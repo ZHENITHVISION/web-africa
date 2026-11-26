@@ -5,13 +5,13 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
   const caption = t => `<figcaption>${t} · <a href="/credits/">Crédits ↗</a></figcaption>`;
 
   const art = t => t === 'zenith'
-    ? `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-zenith-cover.webp" type="image/webp"><img src="/photos/demo-zenith-cover.jpg" alt="ZENITH VISION — Agence de Communication Visuelle &amp; Supports Événementiels" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>ZENITH VISION / COMMUNICATION VISUELLE</small><strong>Faites connaître votre marque.<br>En 3 secondes.</strong><span>KAKÉMONOS / BANNIÈRES / LOGOS / VIDÉOS IA</span></div></div>`
+    ? `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-zenith-cover.webp" type="image/webp"><img src="/photos/demo-zenith-cover.jpg" alt="ZENITH VISION — Agence de Communication Visuelle &amp; Supports Événementiels" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>ZENITH VISION / COMMUNICATION VISUELLE</small><strong>Faites connaître votre marque.<br>En 3 secondes.</strong><span>COMMUNICATION VISUELLE / MARQUAGE GRAND FORMAT / SUPPORTS ÉVÉNEMENTIELS</span></div></div>`
     : t === 'zgl'
     ? `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-zgl-cover.webp" type="image/webp"><img src="/photos/demo-zgl-cover.jpg" alt="ZIDOMA GLOBAL LOGISTICS — Fournitures, Travaux &amp; Maintenance" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>ZIDOMA GLOBAL LOGISTICS / MULTISERVICES</small><strong>Vos équipements.<br>Vos travaux. Nos solutions.</strong><span>FOURNITURES / MAINTENANCE / ÉNERGIE / LOCATION</span></div></div>`
     : `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-restaurant-cover.webp" type="image/webp"><img src="/photos/demo-restaurant-cover.jpg" alt="Savana — Modèle Restaurant &amp; Gastronomie" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>SAVANA / CONCEPT RESTAURANT</small><strong>L’art culinaire d’Afrique.<br>Au cœur de Ouaga.</strong><span>GRILLADES / CUISINE SAHÉLIENNE / LOUNGE</span></div></div>`;
 
   const demos = [
-    ['zenith', 'ZENITH VISION', 'Communication Visuelle & Événementiel', 'Supports grand format (kakémonos grande base 85x200, roll-up dos gris occultant), identités de marque et vidéos publicitaires IA en 48H chrono.', 'https://zenith-vision.vercel.app', true],
+    ['zenith', 'ZENITH VISION', 'Communication Visuelle & Événementiel', 'Supports grand format (kakémonos grande base 85x200, roll-up dos gris occultant), enseignes et supports événementiels d’entreprise.', 'https://zenith-vision.vercel.app', true],
     ['zgl', 'ZIDOMA GLOBAL LOGISTICS', 'Multiservices & Logistique B2B', 'Fournitures professionnelles certifiées, maintenance industrielle, travaux électriques & climatisation et location de véhicules & engins.', 'https://zidoma-global-logistics.vercel.app', true],
     ['restaurant', 'Savana', 'Restaurant & Gastronomie', 'Une vitrine gourmande pour mettre en valeur les spécialités sahéliennes, la carte et booster les réservations WhatsApp.', '/demos/restaurant/', false]
   ];
@@ -107,15 +107,15 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
           <div class="hero-copy">
             <div class="hero-pill-badge">
               <span class="badge-dot-cyan"></span>
-              <span>WEB AFRICA · STUDIO DIGITAL CRÉATIF · OUAGADOUGOU</span>
+              <span>WEB AFRICA · SITES WEB &amp; SOLUTIONS DIGITALES · OUAGADOUGOU</span>
             </div>
-            <h1>Votre savoir-faire mérite un site web <span class="gradient-cyan">remarquable, rapide &amp; rentable.</span></h1>
-            <p class="hero-intro">Nous concevons des sites vitrines percutants, des identités visuelles fortes et des outils digitaux adaptés au Burkina Faso, directement connectés à votre WhatsApp.</p>
+            <h1>Gagnez en crédibilité et attirez des clients avec <span class="gradient-cyan">un site web &amp; des solutions digitales sur mesure.</span></h1>
+            <p class="hero-intro">Nous concevons des sites vitrines professionnels, des boutiques en ligne et des solutions digitales sur mesure adaptées au Burkina Faso, directement connectés à votre WhatsApp.</p>
             <div class="actions">
-              <a href="/tarifs/#estimateur" class="btn-popy-primary">
-                <span>Calculer mon devis en direct</span> <span class="btn-arrow">↗</span>
+              <a href="/configurateur/" class="btn-popy-primary">
+                <span>Configurer mon devis en direct</span> <span class="btn-arrow">↗</span>
               </a>
-              <a class="btn-popy-glass" href="https://wa.me/22669291337?text=Bonjour%20Abdoul%20Salam%2C%20je%20souhaite%20un%20devis%20pour%20mon%20site%20web." target="_blank" rel="noopener noreferrer">
+              <a class="btn-popy-glass" href="https://wa.me/22669291337?text=Bonjour%20WebAfrica%2C%20j'ai%20un%20projet%20de%20site%20web%20ou%20de%20solution%20digitale%20et%20je%20souhaite%20en%20discuter." target="_blank" rel="noopener noreferrer">
                 <span>Discuter sur WhatsApp</span> <span class="wa-dot"></span>
               </a>
             </div>
@@ -143,15 +143,17 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
       <div class="service-ribbon" aria-hidden="true">
         <div class="ribbon-track">
           <span>SITES VITRINES CLÉ EN MAIN</span><i class="dot-glow">●</i>
-          <span>ESTIMATEUR EN DIRECT</span><i class="dot-glow">●</i>
-          <span>IDENTITÉ VISUELLE &amp; LOGOS</span><i class="dot-glow">●</i>
+          <span>SOLUTIONS DIGITALES SUR MESURE</span><i class="dot-glow">●</i>
+          <span>CONFIGURATEUR DE DEVIS EN DIRECT</span><i class="dot-glow">●</i>
+          <span>OUTILS MÉTIERS &amp; CALCULATEURS</span><i class="dot-glow">●</i>
           <span>RÉFÉRENCEMENT LOCAL GOOGLE</span><i class="dot-glow">●</i>
           <span>COMMANDES WHATSAPP</span><i class="dot-glow">●</i>
           <span>ESPACES MEMBRES SÉCURISÉS</span><i class="dot-glow">●</i>
           <span>MAINTENANCE PRO</span><i class="dot-glow">●</i>
           <span>SITES VITRINES CLÉ EN MAIN</span><i class="dot-glow">●</i>
-          <span>ESTIMATEUR EN DIRECT</span><i class="dot-glow">●</i>
-          <span>IDENTITÉ VISUELLE &amp; LOGOS</span><i class="dot-glow">●</i>
+          <span>SOLUTIONS DIGITALES SUR MESURE</span><i class="dot-glow">●</i>
+          <span>CONFIGURATEUR DE DEVIS EN DIRECT</span><i class="dot-glow">●</i>
+          <span>OUTILS MÉTIERS &amp; CALCULATEURS</span><i class="dot-glow">●</i>
           <span>RÉFÉRENCEMENT LOCAL GOOGLE</span><i class="dot-glow">●</i>
           <span>COMMANDES WHATSAPP</span><i class="dot-glow">●</i>
           <span>ESPACES MEMBRES SÉCURISÉS</span><i class="dot-glow">●</i>
@@ -269,10 +271,10 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
           </div>
           <div class="expertise-bento-grid">
             ${[
-              ['01', 'Sites vitrines clé en main', 'Clairs, ultra-rapides sur smartphone et connectés directement à votre WhatsApp.', 'site-vitrine', 'site', '〈/〉', 'Dès 119 000 FCFA'],
-              ['02', 'Logos & identité visuelle', 'Une signature visuelle soignée, vectorielle et mémorable sur tous vos supports.', 'identite-visuelle', 'logo', 'Aa', 'Dès 40 000 FCFA'],
+              ['01', 'Sites vitrines professionnels', 'Clairs, ultra-rapides sur smartphone et connectés directement à votre WhatsApp.', 'site-vitrine', 'site', '〈/〉', 'Dès 119 000 FCFA'],
+              ['02', 'Solutions Digitales sur mesure', 'Outils internes, calculateurs de devis, automatisations et capture de prospects.', 'solutions-digitales', 'solutions', '⚡', 'Sur devis'],
               ['03', 'Référencement local Google', 'Des pages optimisées pour être trouvé facilement à Ouagadougou et au Burkina.', 'seo-local', 'seo', '◎', 'Audit dès 50 000 FCFA'],
-              ['04', 'Vidéos publicitaires IA', 'Des formats percutants pour capter l’attention sur Facebook, TikTok et WhatsApp.', 'video-publicitaire-ia', 'video', '▷', 'Sur devis']
+              ['04', 'Boutiques & e-commerce', 'Catalogues interactifs, paniers d’achat et commandes directes reliées à WhatsApp.', 'site-e-commerce', 'ecommerce', '🛒', 'Sur devis']
             ].map(([n, t, d, s, b, icon, price]) => `
               <article class="bento-card">
                 <div class="bento-top">
@@ -310,10 +312,10 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
       const type = p.slug.split('/')[1];
       const match = demos.find(d => d[0] === type);
       if (match) {
-        const [, name, sector, desc] = match;
+        const [, name, sector, desc, linkUrl, isExt] = match;
         p.title = `${name} — Réalisation & Démonstration | WEB AFRICA`;
         p.body = head(`${name}<br>${sector}.`, desc, 'Réalisation & Démonstration WEB AFRICA') +
-          section(`<div class="demo-detail-art" data-tilt>${art(type)}</div><div class="split demo-detail"><article class="prose"><h2>L’intention</h2><p>${desc}</p><h2>Les choix graphiques</h2><p>${type === 'btp' ? 'Volumes architecturaux, grands titres et palette bleue : une identité structurée qui donne de la place aux chantiers.' : type === 'cabinet' ? 'Une typographie expressive, un signe directionnel et un contraste marqué pour souligner la clarté de l’accompagnement.' : 'Ambiance chaleureuse aux tons terre cuite et or, photographies de viandes braisées savoureuses et boutons WhatsApp directs pour éveiller l’appétit.'}</p><h2>Le parcours proposé</h2><ol><li>Comprendre l’ambiance et les spécialités de l’établissement.</li><li>Consulter la carte interactive avec prix clairs en FCFA.</li><li>Réserver sa table ou commander directement sur WhatsApp.</li></ol><h2>Ce que vous voyez ici</h2><p>Un modèle sectoriel prêt à l’emploi, créé pour vous projeter. Vos vrais contenus, photos de vos plats et coordonnées remplaceront ces éléments de démonstration.</p></article><aside class="aside"><h3>Une direction qui vous parle ?</h3><p>Adaptons-la à votre établissement, à votre carte et à vos spécialités.</p>${contact('Préparer mon brief', 'btn-popy-primary', '?offre=Pack%20Vitrine%20Essentiel')}<p><a class="btn-popy-glass" href="/demos/${type}/">Visiter le site de démonstration ↗</a></p>${link('demonstrations', 'Toutes les démonstrations', 'textlink')}</aside></div>`) +
+          section(`<div class="demo-detail-art" data-tilt>${art(type)}</div><div class="split demo-detail"><article class="prose"><h2>L’intention</h2><p>${desc}</p><h2>Les choix graphiques</h2><p>${type === 'zenith' ? 'Kakémonos grande base 85x200, roll-up dos gris occultant et identités de marque adaptées aux événements d’entreprise.' : type === 'zgl' ? 'Codes industriels et multiservices B2B, valorisant les équipements certifiés, la maintenance et les engins lourds.' : 'Ambiance chaleureuse aux tons terre cuite et or, photographies de viandes braisées savoureuses et boutons WhatsApp directs pour éveiller l’appétit.'}</p><h2>Le parcours proposé</h2><ol><li>Découvrir l’expertise et les prestations phares de l’entreprise.</li><li>Consulter les réalisations et solutions techniques adaptées.</li><li>Prendre contact ou demander une cotation directement sur WhatsApp.</li></ol><h2>Ce que vous voyez ici</h2><p>${isExt ? 'Un projet réel et fonctionnel conçu pour l’entreprise, consultable directement en ligne.' : 'Un prototype sectoriel prêt à l’emploi pour vous projeter avant personnalisation.'}</p></article><aside class="aside"><h3>Une direction qui vous parle ?</h3><p>Adaptons une solution similaire à votre secteur d’activité et à vos objectifs.</p>${contact('Préparer mon brief', 'btn-popy-primary', '?offre=Pack%20Vitrine%20Essentiel')}<p><a class="btn-popy-glass" href="${linkUrl}" ${isExt ? 'target="_blank" rel="noopener noreferrer"' : ''}>${isExt ? 'Visiter le site en ligne ↗' : 'Visiter le site de démonstration ↗'}</a></p>${link('demonstrations', 'Toutes les démonstrations', 'textlink')}</aside></div>`) +
           cta();
       }
     }
@@ -326,7 +328,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
   const privacy = pages.find(p => p.slug === 'confidentialite');
   if (privacy) {
     privacy.body = head('Votre confiance<br>commence par la clarté.', 'Quelles informations sont utilisées, quand et pourquoi.', 'Politique de confidentialité') +
-      section(`<article class="prose"><h2>Responsable du traitement</h2><p>Le traitement des demandes est assuré par <strong>KOANDA ABDOUL SALAM</strong>, freelance et prestataire indépendant exerçant en nom propre sous le nom commercial <strong>WEB AFRICA</strong> (sans structure sociétaire).<br>Adresse professionnelle : quartier Garghin, Ouagadougou, Burkina Faso.<br>WhatsApp &amp; Téléphone : <a href="https://wa.me/22669291337">+226 69 29 13 37</a><br>Téléphone direct : <a href="tel:+22665414899">+226 65 41 48 99</a><br>E-mail : <a href="mailto:abdousalamkoanda@gmail.com">abdousalamkoanda@gmail.com</a>.</p><h2>Les informations demandées</h2><p>Les formulaires de contact et questionnaires de brief recueillent des coordonnées professionnelles, des détails de projet, un budget indicatif, un calendrier et d’éventuels liens vers vos contenus. Les champs marqués * sont utiles pour établir un devis précis. Ne transmettez jamais de mot de passe ni d’information bancaire sensible.</p><h2>Avant votre envoi</h2><p>Les réponses sont préparées uniquement dans votre navigateur. Le site ne dispose pas de base de données de prospection ni d’enregistrement automatique à votre insu. Vous validez vous-même l’envoi final dans WhatsApp ou par e-mail.</p><h2>Après votre envoi</h2><p>Les données reçues sont utilisées exclusivement pour étudier votre projet, élaborer votre proposition et échanger avec vous. Elles ne sont ni vendues ni cédées à des tiers.</p><h2>Hébergement et services tiers</h2><p>Le site est hébergé par <strong>Hostinger International Ltd.</strong> (61 Lordou Vironos Street, 6023 Larnaca, Chypre - www.hostinger.com) assurant les connexions sécurisées HTTPS. WhatsApp et votre messagerie appliquent leurs propres conditions d'utilisation. Les polices d'écriture et visuels sont servis localement.</p><h2>Conservation et droits</h2><p>Vous disposez d’un droit permanent d’accès, de rectification ou de suppression des informations transmises en écrivant à <a href="mailto:abdousalamkoanda@gmail.com">abdousalamkoanda@gmail.com</a> ou par WhatsApp.</p><h2>Cookies</h2><p>Aucun traceur publicitaire ni cookie d’analyse d’audience n’est présent sur ce site. Un cookie technique facultatif peut être mémorisé uniquement pour vos préférences d’animations.</p>${link('cookies', 'Cookies et préférences', 'textlink')}<h2>Autorité de référence</h2><p>Vous pouvez vous renseigner auprès de la <a href="https://cil.bf/" target="_blank" rel="noopener noreferrer">Commission de l’Informatique et des Libertés du Burkina Faso (CIL)</a>.</p><p class="note">Notice mise à jour en octobre 2026. Prestations de création de sites web en freelance par Abdoul Salam Koanda.</p></article>`);
+      section(`<article class="prose"><h2>Responsable du traitement</h2><p>Le traitement des demandes est assuré par <strong>KOANDA ABDOUL SALAM</strong>, freelance et prestataire indépendant exerçant en nom propre sous le nom commercial <strong>WEB AFRICA</strong> (sans structure sociétaire).<br>Adresse professionnelle : quartier Garghin, Ouagadougou, Burkina Faso.<br>WhatsApp &amp; Téléphone : <a href="https://wa.me/22669291337">+226 69 29 13 37</a><br>Téléphone direct : <a href="tel:+22665414899">+226 65 41 48 99</a><br>E-mail : <a href="mailto:contact@webafrica-bf.com">contact@webafrica-bf.com</a>.</p><h2>Les informations demandées</h2><p>Les formulaires de contact et questionnaires de brief recueillent des coordonnées professionnelles, des détails de projet, un budget indicatif, un calendrier et d’éventuels liens vers vos contenus. Les champs marqués * sont utiles pour établir un devis précis. Ne transmettez jamais de mot de passe ni d’information bancaire sensible.</p><h2>Avant votre envoi</h2><p>Les réponses sont préparées uniquement dans votre navigateur. Le site ne dispose pas de base de données de prospection ni d’enregistrement automatique à votre insu. Vous validez vous-même l’envoi final dans WhatsApp ou par e-mail.</p><h2>Après votre envoi</h2><p>Les données reçues sont utilisées exclusivement pour étudier votre projet, élaborer votre proposition et échanger avec vous. Elles ne sont ni vendues ni cédées à des tiers.</p><h2>Hébergement et services tiers</h2><p>Le site est hébergé par <strong>Hostinger International Ltd.</strong> (61 Lordou Vironos Street, 6023 Larnaca, Chypre - www.hostinger.com) assurant les connexions sécurisées HTTPS. WhatsApp et votre messagerie appliquent leurs propres conditions d'utilisation. Les polices d'écriture et visuels sont servis localement.</p><h2>Conservation et droits</h2><p>Vous disposez d’un droit permanent d’accès, de rectification ou de suppression des informations transmises en écrivant à <a href="mailto:contact@webafrica-bf.com">contact@webafrica-bf.com</a> ou par WhatsApp.</p><h2>Cookies</h2><p>Aucun traceur publicitaire ni cookie d’analyse d’audience n’est présent sur ce site. Un cookie technique facultatif peut être mémorisé uniquement pour vos préférences d’animations.</p>${link('cookies', 'Cookies et préférences', 'textlink')}<h2>Autorité de référence</h2><p>Vous pouvez vous renseigner auprès de la <a href="https://cil.bf/" target="_blank" rel="noopener noreferrer">Commission de l’Informatique et des Libertés du Burkina Faso (CIL)</a>.</p><p class="note">Notice mise à jour en octobre 2026. Prestations de création de sites web en freelance par Abdoul Salam Koanda.</p></article>`);
   }
 
   const cookies = pages.find(p => p.slug === 'cookies');

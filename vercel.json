@@ -3,6 +3,20 @@
   "buildCommand": "node build.mjs",
   "outputDirectory": "dist",
   "framework": null,
+  "redirects": [
+    { "source": "/services/identite-visuelle", "destination": "/services/solutions-digitales/", "permanent": true },
+    { "source": "/services/identite-visuelle/(.*)", "destination": "/services/solutions-digitales/", "permanent": true },
+    { "source": "/services/affiche", "destination": "/services/", "permanent": true },
+    { "source": "/services/affiche/(.*)", "destination": "/services/", "permanent": true },
+    { "source": "/services/video-publicitaire-ia", "destination": "/services/", "permanent": true },
+    { "source": "/services/video-publicitaire-ia/(.*)", "destination": "/services/", "permanent": true },
+    { "source": "/brief/logo", "destination": "/demarrer/", "permanent": true },
+    { "source": "/brief/logo/(.*)", "destination": "/demarrer/", "permanent": true },
+    { "source": "/brief/affiche", "destination": "/demarrer/", "permanent": true },
+    { "source": "/brief/affiche/(.*)", "destination": "/demarrer/", "permanent": true },
+    { "source": "/brief/video", "destination": "/demarrer/", "permanent": true },
+    { "source": "/brief/video/(.*)", "destination": "/demarrer/", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/realisations", "destination": "/demonstrations" },
     { "source": "/realisations/(.*)", "destination": "/demonstrations/$1" }

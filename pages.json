@@ -2,12 +2,12 @@
   {
     "slug": "/",
     "title": "Création site web Burkina Faso | WEB AFRICA",
-    "description": "Création de sites web au Burkina Faso, identité visuelle et SEO local. Sites vitrines dès 119 000 FCFA. Découvrez les offres WEB AFRICA."
+    "description": "Création de sites web professionnels et solutions digitales sur mesure au Burkina Faso. Sites vitrines dès 119 000 FCFA, e-commerce et outils métiers."
   },
   {
     "slug": "services",
-    "title": "Services web & communication visuelle | WEB AFRICA",
-    "description": "Sites vitrines, identité visuelle, SEO local, e-commerce, refonte et maintenance au Burkina Faso. Des services adaptés aux PME."
+    "title": "Services web & solutions digitales | WEB AFRICA",
+    "description": "Sites vitrines, solutions digitales sur mesure, SEO local, e-commerce, refonte et maintenance au Burkina Faso."
   },
   {
     "slug": "services/site-vitrine",
@@ -15,9 +15,9 @@
     "description": "Votre entreprise mérite une présentation aussi sérieuse que son travail. Un site vitrine rassemble votre offre, vos preuves et vos coordonnées dans un espace qui vous appartient."
   },
   {
-    "slug": "services/identite-visuelle",
-    "title": "Identité visuelle et communication au Burkina Faso | WEB AFRICA",
-    "description": "Des couleurs, une typographie et un logo qui racontent la même histoire, sur votre site, vos cartes et vos supports commerciaux."
+    "slug": "services/solutions-digitales",
+    "title": "Solutions Digitales sur mesure au Burkina Faso | WEB AFRICA",
+    "description": "Outils internes, calculateurs de devis en direct, automatisations de tâches et tunnels de capture de prospects adaptés à vos processus métiers."
   },
   {
     "slug": "services/seo-local",
@@ -101,8 +101,8 @@
   },
   {
     "slug": "a-propos",
-    "title": "À propos de WEB AFRICA | Communication visuelle & web",
-    "description": "Découvrez l’approche WEB AFRICA : communication visuelle, sites web accessibles et accompagnement clair pour les entreprises du Burkina Faso."
+    "title": "À propos de WEB AFRICA | Sites web & Solutions Digitales",
+    "description": "Découvrez l’approche WEB AFRICA : création de sites web modernes, solutions digitales sur mesure et accompagnement rigoureux pour les entreprises du Burkina Faso."
   },
   {
     "slug": "conseils",
@@ -145,9 +145,19 @@
     "description": "Informations légales, statut freelance et hébergeur du site WEB AFRICA."
   },
   {
+    "slug": "cookies",
+    "title": "Cookies & préférences | WEB AFRICA",
+    "description": "Préférences de navigation et informations sur les cookies."
+  },
+  {
+    "slug": "credits",
+    "title": "Crédits photographiques | WEB AFRICA",
+    "description": "Crédits des photographies illustrant le site WEB AFRICA."
+  },
+  {
     "slug": "demarrer",
-    "title": "Brief projet : site, affiche, vidéo IA, logo | WEB AFRICA",
-    "description": "Préparez votre projet avec les formulaires WEB AFRICA : site web, affiche, vidéo publicitaire IA et logo. Envoyez un brief complet sur WhatsApp."
+    "title": "Brief projet : site web & solutions digitales | WEB AFRICA",
+    "description": "Préparez votre projet avec les formulaires WEB AFRICA : site web professionnel et solutions digitales sur mesure. Envoyez un brief complet sur WhatsApp."
   },
   {
     "slug": "brief/site",
@@ -155,29 +165,9 @@
     "description": "Pages, fonctionnalités, contenus, domaine et objectifs : précisez l’essentiel pour préparer un devis utile."
   },
   {
-    "slug": "brief/affiche",
-    "title": "Brief Affiche & flyer — Préparer votre projet | WEB AFRICA",
-    "description": "Message exact, format, supports et éléments visuels : réunissons ce qu’il faut pour concevoir votre affiche."
-  },
-  {
-    "slug": "brief/video",
-    "title": "Brief Vidéo publicitaire IA — Préparer votre projet | WEB AFRICA",
-    "description": "Offre, scénario, voix, formats et références : un brief précis pour une vidéo cohérente avec votre marque."
-  },
-  {
-    "slug": "brief/logo",
-    "title": "Brief Logo & identité — Préparer votre projet | WEB AFRICA",
-    "description": "Nom exact, personnalité, inspirations et usages : posons les bases de votre identité visuelle."
-  },
-  {
-    "slug": "services/affiche",
-    "title": "Création d’affiches et flyers au Burkina Faso | WEB AFRICA",
-    "description": "Affiches, flyers et visuels publicitaires adaptés à l’impression et aux réseaux sociaux. Remplissez le brief pour un devis précis."
-  },
-  {
-    "slug": "services/video-publicitaire-ia",
-    "title": "Vidéo publicitaire IA au Burkina Faso | WEB AFRICA",
-    "description": "Préparez votre vidéo publicitaire IA : scénario, voix, format, offre et diffusion. Un brief complet pour cadrer votre projet WEB AFRICA."
+    "slug": "brief/solution",
+    "title": "Brief Solution digitale sur mesure — Préparer votre projet | WEB AFRICA",
+    "description": "Décrivez vos processus métiers, vos besoins de calcul ou d’automatisation."
   },
   {
     "slug": "configurateur",

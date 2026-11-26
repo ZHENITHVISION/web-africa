@@ -37,7 +37,7 @@ if (form) {
     message = `Bonjour WEB AFRICA,\n\nJe souhaite un devis pour mon projet.\nNom : ${f.get('name')}\nEntreprise : ${f.get('company') || 'À préciser'}\nSecteur : ${f.get('sector')}\nBesoin : ${f.get('offer')}\nBudget : ${f.get('budget')}\nDélai : ${f.get('deadline') || 'À préciser'}\n\n${f.get('message')}`;
     document.getElementById('brief-text').textContent = message;
     document.getElementById('send-wa').href = 'https://wa.me/22669291337?text=' + encodeURIComponent(message);
-    document.getElementById('send-mail').href = 'mailto:abdousalamkoanda@gmail.com?subject=' + encodeURIComponent('Demande de devis — WEB AFRICA') + '&body=' + encodeURIComponent(message);
+    document.getElementById('send-mail').href = 'mailto:contact@webafrica-bf.com?subject=' + encodeURIComponent('Demande de devis — WEB AFRICA') + '&body=' + encodeURIComponent(message);
     const result = document.getElementById('result');
     result.hidden = false;
     result.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
