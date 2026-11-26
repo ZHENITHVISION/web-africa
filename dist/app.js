@@ -64,7 +64,7 @@ const prefersReduced = matchMedia('(prefers-reduced-motion: reduce)');
 if (!prefersReduced.matches) {
   // 1. Observer pour le Scroll Reveal fluide sur TOUTES les pages
   const revealElements = document.querySelectorAll(
-    '.bento-card, .pricecard, .metric-item, .guide-card, .demo-card, .step, .calc-spotlight-box, .sub-100k-banner, .site-types-guide, .sectionhead, .sector, .card, .aside, .prose, .brief-choice, .faq details, .tablewrap, .pricing-overview-grid article'
+    '.bento-card, .pricecard, .metric-item, .guide-card, .demo-card, .step, .calc-spotlight-box, .site-types-guide, .sectionhead, .sector, .card, .aside, .prose, .brief-choice, .faq details, .tablewrap, .pricing-overview-grid article'
   );
 
   revealElements.forEach((el) => {
@@ -122,7 +122,7 @@ if (!prefersReduced.matches) {
   counterElements.forEach(el => counterObserver.observe(el));
 
   // 3. Effet curseur lumineux (Radial Glow) sur les cartes
-  const interactiveCards = document.querySelectorAll('.bento-card, .guide-card, .pricecard, .calc-spotlight-box, .sub-100k-banner, .card, .aside, .sector, .brief-choice');
+  const interactiveCards = document.querySelectorAll('.bento-card, .guide-card, .pricecard, .calc-spotlight-box, .card, .aside, .sector, .brief-choice');
   interactiveCards.forEach(card => {
     card.addEventListener('pointermove', e => {
       const rect = card.getBoundingClientRect();

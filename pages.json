@@ -46,22 +46,22 @@
   },
   {
     "slug": "demonstrations",
-    "title": "Nos réalisations & démonstrations — Savoir-faire web | WEB AFRICA",
+    "title": "Nos réalisations & démonstrations | WEB AFRICA",
     "description": "Explorez trois concepts de sites BTP, cabinet et restaurant. Démonstrations de l’approche graphique et des parcours de contact WEB AFRICA."
   },
   {
     "slug": "demonstrations/zenith",
-    "title": "ZENITH VISION — Réalisation & Démonstration | WEB AFRICA",
+    "title": "ZENITH VISION | WEB AFRICA",
     "description": "Kakémonos grande base 85x200, roll-up dos gris, identités de marque et vidéos IA en 48H."
   },
   {
     "slug": "demonstrations/zgl",
-    "title": "ZIDOMA GLOBAL LOGISTICS — Réalisation & Démonstration | WEB AFRICA",
+    "title": "ZIDOMA GLOBAL LOGISTICS | WEB AFRICA",
     "description": "Fournitures certifiées, maintenance technique industrielle et location de véhicules & engins."
   },
   {
     "slug": "demonstrations/restaurant",
-    "title": "Savana — Réalisation & Démonstration | WEB AFRICA",
+    "title": "Savana | WEB AFRICA",
     "description": "Une vitrine gourmande avec carte interactive, spécialités sahéliennes et réservations WhatsApp."
   },
   {
@@ -96,12 +96,12 @@
   },
   {
     "slug": "creation-site-web-ouagadougou",
-    "title": "Création site web Ouagadougou | Agence web WEB AFRICA",
+    "title": "Création site web Ouagadougou | WEB AFRICA",
     "description": "Création de sites web à Ouagadougou pour PME, BTP, cabinets et restaurants. Design mobile, contact WhatsApp et offres dès 119 000 FCFA."
   },
   {
     "slug": "a-propos",
-    "title": "À propos de WEB AFRICA | Sites web & Solutions Digitales",
+    "title": "À propos de l’agence | WEB AFRICA",
     "description": "Découvrez l’approche WEB AFRICA : création de sites web modernes, solutions digitales sur mesure et accompagnement rigoureux pour les entreprises du Burkina Faso."
   },
   {
@@ -145,11 +145,6 @@
     "description": "Informations légales, statut freelance et hébergeur du site WEB AFRICA."
   },
   {
-    "slug": "cookies",
-    "title": "Cookies & préférences | WEB AFRICA",
-    "description": "Préférences de navigation et informations sur les cookies."
-  },
-  {
     "slug": "credits",
     "title": "Crédits photographiques | WEB AFRICA",
     "description": "Crédits des photographies illustrant le site WEB AFRICA."
@@ -161,12 +156,12 @@
   },
   {
     "slug": "brief/site",
-    "title": "Brief Site web — Préparer votre projet | WEB AFRICA",
+    "title": "Brief Site web | WEB AFRICA",
     "description": "Pages, fonctionnalités, contenus, domaine et objectifs : précisez l’essentiel pour préparer un devis utile."
   },
   {
     "slug": "brief/solution",
-    "title": "Brief Solution digitale sur mesure — Préparer votre projet | WEB AFRICA",
+    "title": "Brief Solution digitale sur mesure | WEB AFRICA",
     "description": "Décrivez vos processus métiers, vos besoins de calcul ou d’automatisation."
   },
   {

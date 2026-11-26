@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.webafrica-bf\.com [NC]
+RewriteRule ^(.*)$ https://webafrica-bf.com/$1 [L,R=301]

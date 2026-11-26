@@ -14,7 +14,6 @@
  *   * Espace Membre Complet + Dépôt de Dossiers (+550 000 F)
  * - Étape 4 : Référencement SEO (Base inclus 0 FCFA ou Spécifique ciblé +15 000 FCFA)
  * - Étape 5 : Besoins spécifiques complémentaires (Section sombre Sur devis)
- * - Notice Budget < 100 000 FCFA
  * - Étape 6 : Récapitulatif complet et SOMME TOTALE EN BAS
  */
 
@@ -319,18 +318,6 @@ export function getConfigurateurHtml(isSubSection = false) {
           </div>
         </div>
       </section>
-
-      <!-- BANNIÈRE BUDGET INFÉRIEUR À 100 000 FCFA -->
-      <div class="sub-100k-banner config-sub-100k">
-        <div class="sub-100k-content">
-          <span class="sub-100k-tag">BUDGET FLEXIBLE · PROJETS DE DÉPART</span>
-          <h3>Votre budget est inférieur à 100 000 FCFA ?</h3>
-          <p>Vous avez besoin d’une page de présentation simple (One Page synthétique), d’une carte de visite digitale ou d’un lancement à budget serré ? Contactez-nous directement pour un devis personnalisé adapté à vos moyens.</p>
-        </div>
-        <a class="btn-popy-glass sub-100k-btn" href="https://wa.me/22669291337?text=Bonjour%20WEB%20AFRICA%2C%20mon%20budget%20est%20inf%C3%A9rieur%20%C3%A0%20100%20000%20FCFA%2C%20je%20souhaite%20un%20devis%20personnalis%C3%A9." target="_blank" rel="noopener noreferrer">
-          <span>Échanger sur WhatsApp pour un devis sur-mesure</span> <span class="arrow">↗</span>
-        </a>
-      </div>
 
       <!-- ÉTAPE 5 : RÉCAPITULATIF PROFORMA & SOMME TOTALE (JUSTE EN BAS) -->
       <section class="config-final-summary" id="final-summary-block">

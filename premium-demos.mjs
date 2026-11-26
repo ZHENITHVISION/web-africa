@@ -141,7 +141,7 @@ for (const [id, d] of Object.entries(datasets)) {
     `;
 
     const h = template
-      .replace(/<title>.*?<\/title>/, `<title>${c[0]} | Démonstration WEB AFRICA</title>`)
+      .replace(/<title>.*?<\/title>/, `<title>${c[0]} : Démonstration | WEB AFRICA</title>`)
       .replace(/<main>[\s\S]*?<\/main>/, `<main>${detail}</main>`);
 
     const file = 'dist' + base + 'detail-' + (i + 1) + '/index.html';

@@ -335,10 +335,13 @@
       proformaCustomList.innerHTML = '';
     }
 
-    // Affichage du grand montant total en bas
+    // Affichage du grand montant total en bas avec pulsation subtile B2B (150ms scale 1.03)
     const formattedTotal = state.total.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
     if (proformaTotalPrice) {
       proformaTotalPrice.innerHTML = `${formattedTotal} <small>FCFA</small>`;
+      proformaTotalPrice.classList.remove('price-pulse');
+      void proformaTotalPrice.offsetWidth; // Force reflow
+      proformaTotalPrice.classList.add('price-pulse');
     }
 
     // Génération du message WhatsApp complet et soigné

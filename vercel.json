@@ -4,6 +4,19 @@
   "outputDirectory": "dist",
   "framework": null,
   "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.webafrica-bf.com"
+        }
+      ],
+      "destination": "https://webafrica-bf.com/$1",
+      "permanent": true
+    },
+    { "source": "/cookies", "destination": "/confidentialite/", "permanent": true },
+    { "source": "/cookies/(.*)", "destination": "/confidentialite/", "permanent": true },
     { "source": "/services/identite-visuelle", "destination": "/services/solutions-digitales/", "permanent": true },
     { "source": "/services/identite-visuelle/(.*)", "destination": "/services/solutions-digitales/", "permanent": true },
     { "source": "/services/affiche", "destination": "/services/", "permanent": true },

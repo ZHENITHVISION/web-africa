@@ -213,10 +213,6 @@
   color: #334155;
 }
 
-.config-sub-100k {
-  margin: 20px 0;
-}
-
 /* Sélecteur de pages pour Vitrine (2 à 15 pages) */
 .pages-picker-wrap {
   margin-top: 22px;
@@ -1173,5 +1169,20 @@
 
   .page-btn-item .p-sub {
     font-size: 9.5px !important;
+  }
+}
+
+/* Animation pulsation prix B2B (150ms scale 1.03) */
+.price-pulse {
+  animation: pricePulse 150ms ease-out;
+}
+@keyframes pricePulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .price-pulse {
+    animation: none !important;
   }
 }

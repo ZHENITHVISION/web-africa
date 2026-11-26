@@ -1,14 +1,14 @@
 import fs from 'node:fs';
 
-export function upgrade(pages, { add, head, section, cta, prices, faq, steps, link, contact, eyebrow, assetVer, siteTypesGuide, sub100kBanner }) {
+export function upgrade(pages, { add, head, section, cta, prices, faq, steps, link, contact, eyebrow, assetVer, siteTypesGuide }) {
   const photo = (id, alt, eager = false) => `<img src="/photos/${id}.jpg" alt="${alt}" width="1280" height="${id === 'formation' ? 720 : id === 'ouaga' ? 525 : 853}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
   const caption = t => `<figcaption>${t} · <a href="/credits/">Crédits ↗</a></figcaption>`;
 
   const art = t => t === 'zenith'
-    ? `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-zenith-cover.webp" type="image/webp"><img src="/photos/demo-zenith-cover.jpg" alt="ZENITH VISION — Agence de Communication Visuelle &amp; Supports Événementiels" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>ZENITH VISION / COMMUNICATION VISUELLE</small><strong>Faites connaître votre marque.<br>En 3 secondes.</strong><span>COMMUNICATION VISUELLE / MARQUAGE GRAND FORMAT / SUPPORTS ÉVÉNEMENTIELS</span></div></div>`
+    ? `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-zenith-cover.webp" type="image/webp"><img src="/photos/demo-zenith-cover.jpg" alt="ZENITH VISION : Agence de Communication Visuelle &amp; Supports Événementiels" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>ZENITH VISION / COMMUNICATION VISUELLE</small><strong>Faites connaître votre marque.<br>En 3 secondes.</strong><span>COMMUNICATION VISUELLE / MARQUAGE GRAND FORMAT / SUPPORTS ÉVÉNEMENTIELS</span></div></div>`
     : t === 'zgl'
-    ? `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-zgl-cover.webp" type="image/webp"><img src="/photos/demo-zgl-cover.jpg" alt="ZIDOMA GLOBAL LOGISTICS — Fournitures, Travaux &amp; Maintenance" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>ZIDOMA GLOBAL LOGISTICS / MULTISERVICES</small><strong>Vos équipements.<br>Vos travaux. Nos solutions.</strong><span>FOURNITURES / MAINTENANCE / ÉNERGIE / LOCATION</span></div></div>`
-    : `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-restaurant-cover.webp" type="image/webp"><img src="/photos/demo-restaurant-cover.jpg" alt="Savana — Modèle Restaurant &amp; Gastronomie" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>SAVANA / CONCEPT RESTAURANT</small><strong>L’art culinaire d’Afrique.<br>Au cœur de Ouaga.</strong><span>GRILLADES / CUISINE SAHÉLIENNE / LOUNGE</span></div></div>`;
+    ? `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-zgl-cover.webp" type="image/webp"><img src="/photos/demo-zgl-cover.jpg" alt="ZIDOMA GLOBAL LOGISTICS : Fournitures, Travaux &amp; Maintenance" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>ZIDOMA GLOBAL LOGISTICS / MULTISERVICES</small><strong>Vos équipements.<br>Vos travaux. Nos solutions.</strong><span>FOURNITURES / MAINTENANCE / ÉNERGIE / LOCATION</span></div></div>`
+    : `<div class="demo-art demo-art-photo"><picture><source srcset="/photos/demo-restaurant-cover.webp" type="image/webp"><img src="/photos/demo-restaurant-cover.jpg" alt="Savana : Modèle Restaurant &amp; Gastronomie" class="demo-cover-img" width="720" height="520" loading="lazy" decoding="async"></picture><div class="demo-art-overlay"><small>SAVANA / CONCEPT RESTAURANT</small><strong>L’art culinaire d’Afrique.<br>Au cœur de Ouaga.</strong><span>GRILLADES / CUISINE SAHÉLIENNE / LOUNGE</span></div></div>`;
 
   const demos = [
     ['zenith', 'ZENITH VISION', 'Communication Visuelle & Événementiel', 'Supports grand format (kakémonos grande base 85x200, roll-up dos gris occultant), enseignes et supports événementiels d’entreprise.', 'https://zenith-vision.vercel.app', true],
@@ -22,7 +22,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
   const homePricesOverview = () => `
     <div class="sectionhead">
       <div>
-        <span class="eyebrow-cyan">— TARIFS CLAIRS &amp; TRANSPARENTS</span>
+        <span class="eyebrow-cyan">TARIFS CLAIRS &amp; TRANSPARENTS</span>
         <h2>Le bon site web, au juste prix en FCFA.</h2>
       </div>
       <p>Des formules tout compris sans frais cachés. Nom de domaine .com standard et hébergement 1 an offerts*.</p>
@@ -86,8 +86,6 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
       </article>
     </div>
 
-    ${sub100kBanner}
-
     <div class="pricing-cta-center">
       <a href="/tarifs/#estimateur" class="btn-popy-primary">
         <span>Lancer l'Estimateur en direct &amp; calculer mon total</span> <span class="btn-arrow">↗</span>
@@ -120,9 +118,9 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
               </a>
             </div>
             <div class="hero-points">
-              <span class="tech-chip">⚡ Pack Vitrine dès 119 000 FCFA</span>
-              <span class="tech-chip">🌐 Domaine .com + hébergement 1 an offerts*</span>
-              <span class="tech-chip">📱 100% Fluide sur smartphone</span>
+              <span class="tech-chip"><svg class="tech-chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Pack Vitrine dès 119 000 FCFA</span>
+              <span class="tech-chip"><svg class="tech-chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Domaine .com + hébergement 1 an offerts*</span>
+              <span class="tech-chip"><svg class="tech-chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><line x1="12" x2="12.01" y1="18" y2="18"/></svg> 100% Fluide sur smartphone</span>
             </div>
           </div>
           <div class="hero-scene" data-tilt>
@@ -142,22 +140,22 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
 
       <div class="service-ribbon" aria-hidden="true">
         <div class="ribbon-track">
-          <span>SITES VITRINES CLÉ EN MAIN</span><i class="dot-glow">●</i>
-          <span>SOLUTIONS DIGITALES SUR MESURE</span><i class="dot-glow">●</i>
-          <span>CONFIGURATEUR DE DEVIS EN DIRECT</span><i class="dot-glow">●</i>
-          <span>OUTILS MÉTIERS &amp; CALCULATEURS</span><i class="dot-glow">●</i>
-          <span>RÉFÉRENCEMENT LOCAL GOOGLE</span><i class="dot-glow">●</i>
-          <span>COMMANDES WHATSAPP</span><i class="dot-glow">●</i>
-          <span>ESPACES MEMBRES SÉCURISÉS</span><i class="dot-glow">●</i>
-          <span>MAINTENANCE PRO</span><i class="dot-glow">●</i>
-          <span>SITES VITRINES CLÉ EN MAIN</span><i class="dot-glow">●</i>
-          <span>SOLUTIONS DIGITALES SUR MESURE</span><i class="dot-glow">●</i>
-          <span>CONFIGURATEUR DE DEVIS EN DIRECT</span><i class="dot-glow">●</i>
-          <span>OUTILS MÉTIERS &amp; CALCULATEURS</span><i class="dot-glow">●</i>
-          <span>RÉFÉRENCEMENT LOCAL GOOGLE</span><i class="dot-glow">●</i>
-          <span>COMMANDES WHATSAPP</span><i class="dot-glow">●</i>
-          <span>ESPACES MEMBRES SÉCURISÉS</span><i class="dot-glow">●</i>
-          <span>MAINTENANCE PRO</span><i class="dot-glow">●</i>
+          <span>SITES VITRINES CLÉ EN MAIN</span><i class="dot-glow">·</i>
+          <span>SOLUTIONS DIGITALES SUR MESURE</span><i class="dot-glow">·</i>
+          <span>CONFIGURATEUR DE DEVIS EN DIRECT</span><i class="dot-glow">·</i>
+          <span>OUTILS MÉTIERS &amp; CALCULATEURS</span><i class="dot-glow">·</i>
+          <span>RÉFÉRENCEMENT LOCAL GOOGLE</span><i class="dot-glow">·</i>
+          <span>COMMANDES WHATSAPP</span><i class="dot-glow">·</i>
+          <span>ESPACES MEMBRES SÉCURISÉS</span><i class="dot-glow">·</i>
+          <span>MAINTENANCE PRO</span><i class="dot-glow">·</i>
+          <span>SITES VITRINES CLÉ EN MAIN</span><i class="dot-glow">·</i>
+          <span>SOLUTIONS DIGITALES SUR MESURE</span><i class="dot-glow">·</i>
+          <span>CONFIGURATEUR DE DEVIS EN DIRECT</span><i class="dot-glow">·</i>
+          <span>OUTILS MÉTIERS &amp; CALCULATEURS</span><i class="dot-glow">·</i>
+          <span>RÉFÉRENCEMENT LOCAL GOOGLE</span><i class="dot-glow">·</i>
+          <span>COMMANDES WHATSAPP</span><i class="dot-glow">·</i>
+          <span>ESPACES MEMBRES SÉCURISÉS</span><i class="dot-glow">·</i>
+          <span>MAINTENANCE PRO</span><i class="dot-glow">·</i>
         </div>
       </div>
 
@@ -192,13 +190,13 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
         <div class="wrap">
           <div class="calc-spotlight-box">
             <div class="calc-spotlight-left">
-              <span class="eyebrow-cyan">⚡ ESTIMATEUR EN DIRECT</span>
+              <span class="eyebrow-cyan">ESTIMATEUR EN DIRECT</span>
               <h2>Estimez votre projet en 30 secondes chrono.</h2>
               <p>Fini les devis opaques et les attentes interminables. Choisissez votre formule (Vitrine Essentiel, Vitrine Pro + Admin, Espace Membre, SEO) : votre tarif exact en FCFA se calcule en temps réel avec synthèse complète pour WhatsApp.</p>
               <div class="calc-features-list">
-                <span>✓ 100% transparent &amp; sans engagement</span>
-                <span>✓ Calcul dynamique selon vos options (Vitrine, Admin, Espace Membre)</span>
-                <span>✓ Synthèse complète prête à envoyer sur WhatsApp</span>
+                <span><svg class="check-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polyline points="20 6 9 17 4 12"/></svg> 100% transparent &amp; sans engagement</span>
+                <span><svg class="check-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polyline points="20 6 9 17 4 12"/></svg> Calcul dynamique selon vos options (Vitrine, Admin, Espace Membre)</span>
+                <span><svg class="check-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polyline points="20 6 9 17 4 12"/></svg> Synthèse complète prête à envoyer sur WhatsApp</span>
               </div>
               <div class="calc-cta-group">
                 <a href="/tarifs/#estimateur" class="btn-popy-primary">
@@ -212,7 +210,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
                   <span class="preview-dot red"></span>
                   <span class="preview-dot yellow"></span>
                   <span class="preview-dot green"></span>
-                  <span class="preview-title">estimateur.webafrica-bf.com</span>
+                  <span class="preview-title">webafrica-bf.com/configurateur/</span>
                 </div>
                 <div class="preview-content">
                   <div class="preview-row">
@@ -247,7 +245,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
         <div class="wrap">
           <div class="sectionhead">
             <div>
-              <span class="eyebrow-cyan">— PORTFOLIO &amp; RÉALISATIONS</span>
+              <span class="eyebrow-cyan">PORTFOLIO &amp; RÉALISATIONS</span>
               <h2>Nos projets réels &amp; démonstrations : projetez-vous tout de suite.</h2>
             </div>
             <p>Découvrez nos réalisations concrètes pour des entreprises au Burkina Faso ainsi que nos prototypes sectoriels : affichage smartphone ultra-fluide, outils sur mesure et conversion WhatsApp.</p>
@@ -264,17 +262,17 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
         <div class="wrap">
           <div class="sectionhead">
             <div>
-              <span class="eyebrow-cyan">— NOS EXPERTISES DIGITALES</span>
+              <span class="eyebrow-cyan">NOS EXPERTISES DIGITALES</span>
               <h2>Tout pour donner de la force et du prestige à votre entreprise.</h2>
             </div>
             <p>Des outils modernes et percutants pour développer votre notoriété et déclencher des prises de contact concrètes.</p>
           </div>
           <div class="expertise-bento-grid">
             ${[
-              ['01', 'Sites vitrines professionnels', 'Clairs, ultra-rapides sur smartphone et connectés directement à votre WhatsApp.', 'site-vitrine', 'site', '〈/〉', 'Dès 119 000 FCFA'],
-              ['02', 'Solutions Digitales sur mesure', 'Outils internes, calculateurs de devis, automatisations et capture de prospects.', 'solutions-digitales', 'solutions', '⚡', 'Sur devis'],
-              ['03', 'Référencement local Google', 'Des pages optimisées pour être trouvé facilement à Ouagadougou et au Burkina.', 'seo-local', 'seo', '◎', 'Audit dès 50 000 FCFA'],
-              ['04', 'Boutiques & e-commerce', 'Catalogues interactifs, paniers d’achat et commandes directes reliées à WhatsApp.', 'site-e-commerce', 'ecommerce', '🛒', 'Sur devis']
+              ['01', 'Sites vitrines professionnels', 'Clairs, ultra-rapides sur smartphone et connectés directement à votre WhatsApp.', 'site-vitrine', 'site', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>`, 'Dès 119 000 FCFA'],
+              ['02', 'Solutions Digitales sur mesure', 'Outils internes, calculateurs de devis, automatisations et capture de prospects.', 'solutions-digitales', 'solutions', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`, 'Sur devis'],
+              ['03', 'Référencement local Google', 'Des pages optimisées pour être trouvé facilement à Ouagadougou et au Burkina.', 'seo-local', 'seo', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`, 'Audit dès 50 000 FCFA'],
+              ['04', 'Boutiques & e-commerce', 'Catalogues interactifs, paniers d’achat et commandes directes reliées à WhatsApp.', 'site-e-commerce', 'ecommerce', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>`, 'Sur devis']
             ].map(([n, t, d, s, b, icon, price]) => `
               <article class="bento-card">
                 <div class="bento-top">
@@ -295,7 +293,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
       </section>
 
       ${section(homePricesOverview(), 'pricing-v2')}
-      ${section(`<span class="eyebrow-cyan">— MÉTHODE DE TRAVAIL</span><h2>Comment on avance ensemble, étape par étape.</h2>${steps()}`, 'process-v2')}
+      ${section(`<span class="eyebrow-cyan">MÉTHODE DE TRAVAIL</span><h2>Comment on avance ensemble, étape par étape.</h2>${steps()}`, 'process-v2')}
       ${section(`<h2>Questions fréquentes</h2>${faq(3)}`)}
       ${cta()}
     `;
@@ -304,7 +302,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
   // MISE À JOUR PROPRE DES PAGES DÉMONSTRATIONS (ZÉRO DUPLICATION AVEC RÉALISATIONS)
   for (const p of pages) {
     if (p.slug === 'demonstrations') {
-      p.title = 'Nos réalisations & démonstrations — Savoir-faire web | WEB AFRICA';
+      p.title = 'Nos réalisations & démonstrations | WEB AFRICA';
       p.body = head('Notre savoir-faire.<br>Vos prochaines idées.', 'Des réalisations concrètes et des concepts originaux pour montrer comment nous organisons les contenus, construisons une identité et préparons le contact.', 'Portfolio & Réalisations') +
         section(`<p class="demo-intro"><strong>Des réalisations et démonstrations conçues pour votre secteur.</strong> ZENITH VISION, ZIDOMA GLOBAL LOGISTICS et le concept Savana sont des modèles réels et fonctionnels adaptés aux entreprises du Burkina Faso. Chaque site est consultable en direct.</p><div class="filters" aria-label="Filtrer les démonstrations"><button aria-pressed="true" data-filter="all">Tout explorer</button><button aria-pressed="false" data-filter="zenith">Communication Visuelle</button><button aria-pressed="false" data-filter="zgl">Logistique &amp; B2B</button><button aria-pressed="false" data-filter="restaurant">Restaurant</button></div>${gallery()}`) +
         cta();
@@ -313,7 +311,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
       const match = demos.find(d => d[0] === type);
       if (match) {
         const [, name, sector, desc, linkUrl, isExt] = match;
-        p.title = `${name} — Réalisation & Démonstration | WEB AFRICA`;
+        p.title = `${name} | WEB AFRICA`;
         p.body = head(`${name}<br>${sector}.`, desc, 'Réalisation & Démonstration WEB AFRICA') +
           section(`<div class="demo-detail-art" data-tilt>${art(type)}</div><div class="split demo-detail"><article class="prose"><h2>L’intention</h2><p>${desc}</p><h2>Les choix graphiques</h2><p>${type === 'zenith' ? 'Kakémonos grande base 85x200, roll-up dos gris occultant et identités de marque adaptées aux événements d’entreprise.' : type === 'zgl' ? 'Codes industriels et multiservices B2B, valorisant les équipements certifiés, la maintenance et les engins lourds.' : 'Ambiance chaleureuse aux tons terre cuite et or, photographies de viandes braisées savoureuses et boutons WhatsApp directs pour éveiller l’appétit.'}</p><h2>Le parcours proposé</h2><ol><li>Découvrir l’expertise et les prestations phares de l’entreprise.</li><li>Consulter les réalisations et solutions techniques adaptées.</li><li>Prendre contact ou demander une cotation directement sur WhatsApp.</li></ol><h2>Ce que vous voyez ici</h2><p>${isExt ? 'Un projet réel et fonctionnel conçu pour l’entreprise, consultable directement en ligne.' : 'Un prototype sectoriel prêt à l’emploi pour vous projeter avant personnalisation.'}</p></article><aside class="aside"><h3>Une direction qui vous parle ?</h3><p>Adaptons une solution similaire à votre secteur d’activité et à vos objectifs.</p>${contact('Préparer mon brief', 'btn-popy-primary', '?offre=Pack%20Vitrine%20Essentiel')}<p><a class="btn-popy-glass" href="${linkUrl}" ${isExt ? 'target="_blank" rel="noopener noreferrer"' : ''}>${isExt ? 'Visiter le site en ligne ↗' : 'Visiter le site de démonstration ↗'}</a></p>${link('demonstrations', 'Toutes les démonstrations', 'textlink')}</aside></div>`) +
           cta();
@@ -328,13 +326,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
   const privacy = pages.find(p => p.slug === 'confidentialite');
   if (privacy) {
     privacy.body = head('Votre confiance<br>commence par la clarté.', 'Quelles informations sont utilisées, quand et pourquoi.', 'Politique de confidentialité') +
-      section(`<article class="prose"><h2>Responsable du traitement</h2><p>Le traitement des demandes est assuré par <strong>KOANDA ABDOUL SALAM</strong>, freelance et prestataire indépendant exerçant en nom propre sous le nom commercial <strong>WEB AFRICA</strong> (sans structure sociétaire).<br>Adresse professionnelle : quartier Garghin, Ouagadougou, Burkina Faso.<br>WhatsApp &amp; Téléphone : <a href="https://wa.me/22669291337">+226 69 29 13 37</a><br>Téléphone direct : <a href="tel:+22665414899">+226 65 41 48 99</a><br>E-mail : <a href="mailto:contact@webafrica-bf.com">contact@webafrica-bf.com</a>.</p><h2>Les informations demandées</h2><p>Les formulaires de contact et questionnaires de brief recueillent des coordonnées professionnelles, des détails de projet, un budget indicatif, un calendrier et d’éventuels liens vers vos contenus. Les champs marqués * sont utiles pour établir un devis précis. Ne transmettez jamais de mot de passe ni d’information bancaire sensible.</p><h2>Avant votre envoi</h2><p>Les réponses sont préparées uniquement dans votre navigateur. Le site ne dispose pas de base de données de prospection ni d’enregistrement automatique à votre insu. Vous validez vous-même l’envoi final dans WhatsApp ou par e-mail.</p><h2>Après votre envoi</h2><p>Les données reçues sont utilisées exclusivement pour étudier votre projet, élaborer votre proposition et échanger avec vous. Elles ne sont ni vendues ni cédées à des tiers.</p><h2>Hébergement et services tiers</h2><p>Le site est hébergé par <strong>Hostinger International Ltd.</strong> (61 Lordou Vironos Street, 6023 Larnaca, Chypre - www.hostinger.com) assurant les connexions sécurisées HTTPS. WhatsApp et votre messagerie appliquent leurs propres conditions d'utilisation. Les polices d'écriture et visuels sont servis localement.</p><h2>Conservation et droits</h2><p>Vous disposez d’un droit permanent d’accès, de rectification ou de suppression des informations transmises en écrivant à <a href="mailto:contact@webafrica-bf.com">contact@webafrica-bf.com</a> ou par WhatsApp.</p><h2>Cookies</h2><p>Aucun traceur publicitaire ni cookie d’analyse d’audience n’est présent sur ce site. Un cookie technique facultatif peut être mémorisé uniquement pour vos préférences d’animations.</p>${link('cookies', 'Cookies et préférences', 'textlink')}<h2>Autorité de référence</h2><p>Vous pouvez vous renseigner auprès de la <a href="https://cil.bf/" target="_blank" rel="noopener noreferrer">Commission de l’Informatique et des Libertés du Burkina Faso (CIL)</a>.</p><p class="note">Notice mise à jour en octobre 2026. Prestations de création de sites web en freelance par Abdoul Salam Koanda.</p></article>`);
-  }
-
-  const cookies = pages.find(p => p.slug === 'cookies');
-  if (cookies) {
-    cookies.body = head('Votre navigation.<br>Vos préférences.', 'Des réglages utiles, sans suivi publicitaire ajouté.', 'Cookies & préférences') +
-      section(`<article class="prose"><h2>Aucun pixel publicitaire ni outil d’audience</h2><p>Cette version ne charge ni Google Analytics, ni Meta Pixel, ni vidéo intégrée depuis un service tiers. Les fichiers visuels et les polices sont servis avec le site.</p><h2>Un réglage facultatif</h2><p>Si vous choisissez de mémoriser vos préférences, le cookie <code>wa_preferences</code> conserve votre choix d’animations, la version du réglage et sa date pendant six mois. Il ne contient ni nom, ni coordonnées, ni brief. Il est limité au site avec SameSite=Strict, et Secure en HTTPS.</p><h2>Continuer sans mémoriser</h2><p>Aucun cookie de préférence n’est alors créé. Le choix s’applique à la page actuelle. La réduction des animations demandée dans votre appareil reste prioritaire.</p><button class="btn orange" data-open-preferences>Gérer mes préférences</button><h2>Changer d’avis</h2><p>Le réglage reste accessible en bas de chaque page. Vous pouvez le modifier ou supprimer le cookie. Si un outil de suivi est ajouté à l’avenir, les informations et les choix proposés devront être adaptés avant son activation.</p></article>`);
+      section(`<article class="prose"><h2>Responsable du traitement</h2><p>Le traitement des demandes est assuré par <strong>KOANDA ABDOUL SALAM</strong>, sous le nom commercial <strong>WEB AFRICA</strong> (Agence de création web &amp; solutions digitales).<br>Adresse professionnelle : quartier Garghin, Ouagadougou, Burkina Faso.<br>WhatsApp &amp; Téléphone : <a href="https://wa.me/22669291337">+226 69 29 13 37</a><br>Téléphone direct : <a href="tel:+22665414899">+226 65 41 48 99</a><br>E-mail : <a href="mailto:contact@webafrica-bf.com">contact@webafrica-bf.com</a>.</p><h2>Les informations demandées</h2><p>Les formulaires de contact et questionnaires de brief recueillent des coordonnées professionnelles, des détails de projet, un budget indicatif, un calendrier et d’éventuels liens vers vos contenus. Les champs marqués * sont utiles pour établir un devis précis. Ne transmettez jamais de mot de passe ni d’information bancaire sensible.</p><h2>Avant votre envoi</h2><p>Les réponses sont préparées uniquement dans votre navigateur. Le site ne dispose pas de base de données de prospection ni d’enregistrement automatique à votre insu. Vous validez vous-même l’envoi final dans WhatsApp ou par e-mail.</p><h2>Après votre envoi</h2><p>Les données reçues sont utilisées exclusivement pour étudier votre projet, élaborer votre proposition et échanger avec vous. Elles ne sont ni vendues ni cédées à des tiers.</p><h2>Hébergement et services tiers</h2><p>Le site est hébergé par <strong>Hostinger International Ltd.</strong> (61 Lordou Vironos Street, 6023 Larnaca, Chypre - www.hostinger.com) assurant les connexions sécurisées HTTPS. WhatsApp et votre messagerie appliquent leurs propres conditions d'utilisation. Les polices d'écriture et visuels sont servis localement.</p><h2>Conservation et droits</h2><p>Vous disposez d’un droit permanent d’accès, de rectification ou de suppression des informations transmises en écrivant à <a href="mailto:contact@webafrica-bf.com">contact@webafrica-bf.com</a> ou par WhatsApp.</p><h2>Cookies &amp; Respect de la vie privée</h2><p>Ce site n'utilise aucun cookie publicitaire ni traceur d'audience invasif. Les préférences de réduction des animations de votre appareil (<code>prefers-reduced-motion</code>) sont respectées automatiquement et nativement en silence.</p><h2>Autorité de référence</h2><p>Vous pouvez vous renseigner auprès de la <a href="https://cil.bf/" target="_blank" rel="noopener noreferrer">Commission de l’Informatique et des Libertés du Burkina Faso (CIL)</a>.</p><p class="note">Notice mise à jour en octobre 2026. Prestations de création de sites web et solutions digitales par Abdoul Salam Koanda.</p></article>`);
   }
 
   const credits = JSON.parse(fs.readFileSync('photo-credits.json', 'utf8'));
