@@ -2,12 +2,12 @@
   {
     "slug": "/",
     "title": "Création site web Burkina Faso | WEB AFRICA",
-    "description": "Création de sites web professionnels et solutions digitales sur mesure au Burkina Faso. Sites vitrines dès 119 000 FCFA, e-commerce et outils métiers."
+    "description": "Création de sites web professionnels au Burkina Faso. Pack Vitrine Essentiel à 119 000 FCFA, Pack Croissance PME à 220 000 FCFA et Suivi & Croissance à 20 000 FCFA/mois."
   },
   {
     "slug": "services",
-    "title": "Services web & solutions digitales | WEB AFRICA",
-    "description": "Sites vitrines, solutions digitales sur mesure, SEO local, e-commerce, refonte et maintenance au Burkina Faso."
+    "title": "Services web & accompagnement | WEB AFRICA",
+    "description": "Sites vitrines, suivi & maintenance mensuelle, référencement local Google Maps, vidéos publicitaires IA et refonte de site au Burkina Faso."
   },
   {
     "slug": "services/site-vitrine",
@@ -15,34 +15,29 @@
     "description": "Votre entreprise mérite une présentation aussi sérieuse que son travail. Un site vitrine rassemble votre offre, vos preuves et vos coordonnées dans un espace qui vous appartient."
   },
   {
-    "slug": "services/solutions-digitales",
-    "title": "Solutions Digitales sur mesure au Burkina Faso | WEB AFRICA",
-    "description": "Outils internes, calculateurs de devis en direct, automatisations de tâches et tunnels de capture de prospects adaptés à vos processus métiers."
+    "slug": "services/maintenance",
+    "title": "Suivi & Maintenance mensuelle au Burkina Faso | WEB AFRICA",
+    "description": "Gardez un site à jour, rapide et sécurisé tout en continuant à optimiser votre visibilité locale sur Google Maps."
   },
   {
     "slug": "services/seo-local",
     "title": "Référencement local à Ouagadougou et au Burkina Faso | WEB AFRICA",
-    "description": "Aidez les prospects qui cherchent vos services dans votre zone à comprendre votre offre et à prendre contact."
+    "description": "Aidez les prospects qui cherchent vos services dans votre zone à trouver votre entreprise sur Google et Google Maps."
   },
   {
-    "slug": "services/site-e-commerce",
-    "title": "Création de boutique en ligne au Burkina Faso | WEB AFRICA",
-    "description": "Du catalogue avec demande sur WhatsApp à une boutique avec panier, choisissons un parcours que vous pouvez réellement gérer."
+    "slug": "services/videos-pub-ia",
+    "title": "Vidéos publicitaires IA pour votre entreprise | WEB AFRICA",
+    "description": "Captez l’attention sur Facebook, Instagram et WhatsApp dès le lancement de votre site avec une vidéo publicitaire courte et professionnelle."
   },
   {
     "slug": "services/refonte-site-web",
     "title": "Refonte de site web à Ouagadougou | WEB AFRICA",
-    "description": "Votre site existe mais ne présente plus correctement votre entreprise ? Repartons de ce qui fonctionne pour améliorer le reste."
-  },
-  {
-    "slug": "services/maintenance",
-    "title": "Maintenance et suivi de site web au Burkina Faso | WEB AFRICA",
-    "description": "Un service ou un numéro change ? Votre site doit rester une source d’information fiable pour vos clients."
+    "description": "Votre site existe mais ne présente plus correctement votre entreprise ? Repartons sur des bases modernes et rapides sur mobile."
   },
   {
     "slug": "tarifs",
     "title": "Tarifs création site web Burkina Faso | WEB AFRICA",
-    "description": "Pack Vitrine Essentiel dès 119 000 FCFA, Pack Vitrine Pro + Admin de 250 000 à 450 000 FCFA, Option Espace Membre dès +200 000 FCFA. Comparez les formules et estimez en direct."
+    "description": "Pack Vitrine Essentiel à 119 000 FCFA, Pack Croissance PME à 220 000 FCFA et Suivi & Croissance à 20 000 FCFA/mois (ou 50 000 FCFA/trimestre). Comparez et estimez en direct."
   },
   {
     "slug": "demonstrations",
@@ -167,11 +162,11 @@
   {
     "slug": "configurateur",
     "title": "Configurateur de devis site web en direct | WEB AFRICA",
-    "description": "Calculez votre Pack Vitrine Essentiel (119 000 FCFA), Pack Vitrine Pro + Admin (250 000 à 450 000 FCFA) et option Espace Membre (+200 000 à +550 000 FCFA) en direct avec total calculé."
+    "description": "Estimez votre projet en direct : Pack Vitrine Essentiel (119 000 FCFA), Pack Croissance PME (220 000 FCFA) et Suivi & Croissance (20 000 FCFA/mois ou 50 000 FCFA/trimestre)."
   },
   {
     "slug": "estimateur",
     "title": "Estimateur de devis site web en direct | WEB AFRICA",
-    "description": "Estimez votre Pack Vitrine Essentiel (119 000 FCFA), Pack Vitrine Pro + Admin (250 000 à 450 000 FCFA) et option Espace Membre (+200 000 à +550 000 FCFA) en direct avec total calculé."
+    "description": "Estimez votre projet en direct : Pack Vitrine Essentiel (119 000 FCFA), Pack Croissance PME (220 000 FCFA) et Suivi & Croissance (20 000 FCFA/mois ou 50 000 FCFA/trimestre)."
   }
 ]

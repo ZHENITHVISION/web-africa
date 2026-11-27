@@ -4,6 +4,10 @@
   "outputDirectory": "dist",
   "framework": null,
   "redirects": [
+    { "source": "/services/solutions-digitales", "destination": "/services/", "permanent": true },
+    { "source": "/services/solutions-digitales/(.*)", "destination": "/services/", "permanent": true },
+    { "source": "/services/site-e-commerce", "destination": "/services/", "permanent": true },
+    { "source": "/services/site-e-commerce/(.*)", "destination": "/services/", "permanent": true },
     {
       "source": "/(.*)",
       "has": [
@@ -17,12 +21,12 @@
     },
     { "source": "/cookies", "destination": "/confidentialite/", "permanent": true },
     { "source": "/cookies/(.*)", "destination": "/confidentialite/", "permanent": true },
-    { "source": "/services/identite-visuelle", "destination": "/services/solutions-digitales/", "permanent": true },
-    { "source": "/services/identite-visuelle/(.*)", "destination": "/services/solutions-digitales/", "permanent": true },
+    { "source": "/services/identite-visuelle", "destination": "/services/", "permanent": true },
+    { "source": "/services/identite-visuelle/(.*)", "destination": "/services/", "permanent": true },
     { "source": "/services/affiche", "destination": "/services/", "permanent": true },
     { "source": "/services/affiche/(.*)", "destination": "/services/", "permanent": true },
-    { "source": "/services/video-publicitaire-ia", "destination": "/services/", "permanent": true },
-    { "source": "/services/video-publicitaire-ia/(.*)", "destination": "/services/", "permanent": true },
+    { "source": "/services/video-publicitaire-ia", "destination": "/services/videos-pub-ia/", "permanent": true },
+    { "source": "/services/video-publicitaire-ia/(.*)", "destination": "/services/videos-pub-ia/", "permanent": true },
     { "source": "/brief/logo", "destination": "/demarrer/", "permanent": true },
     { "source": "/brief/logo/(.*)", "destination": "/demarrer/", "permanent": true },
     { "source": "/brief/affiche", "destination": "/demarrer/", "permanent": true },

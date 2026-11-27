@@ -1,5 +1,5 @@
 /**
- * CONFIGURATEUR DE DEVIS — WEB AFRICA
+ * CONFIGURATEUR DE DEVIS - WEB AFRICA
  * Calculateur exact en temps réel · Approche humaine & transparente
  * Contact WhatsApp officiel WEB AFRICA : +226 69 29 13 37
  */
@@ -18,12 +18,12 @@
   const pagesEssentielRadios = form.querySelectorAll('input[name="pages_essentiel"]');
   const badgePagesEssentiel = document.getElementById('badge-pages-essentiel');
 
-  const pagesProSubstep = document.getElementById('pages-pro-substep');
-  const pagesProRadios = form.querySelectorAll('input[name="pages_pro"]');
-  const badgePagesPro = document.getElementById('badge-pages-pro');
+  const pagesCroissanceSubstep = document.getElementById('pages-croissance-substep');
+  const pagesCroissanceRadios = form.querySelectorAll('input[name="pages_croissance"]');
+  const badgePagesCroissance = document.getElementById('badge-pages-croissance');
 
-  // Sélecteurs Espace Membre
-  const memberRadios = form.querySelectorAll('input[name="member_level"]');
+  // Sélecteurs Suivi & Croissance
+  const suiviRadios = form.querySelectorAll('input[name="suivi_plan"]');
 
   // Sélecteurs SEO
   const seoRadios = form.querySelectorAll('input[name="seo_level"]');
@@ -43,7 +43,7 @@
   function initFromURL() {
     const params = new URLSearchParams(window.location.search);
     const site = params.get('site');
-    if (site && ['essentiel', 'pro_admin'].includes(site)) {
+    if (site && ['essentiel', 'croissance'].includes(site)) {
       const r = form.querySelector(`input[name="site_type"][value="${site}"]`);
       if (r) r.checked = true;
     }
@@ -54,15 +54,15 @@
       if (r) r.checked = true;
     }
 
-    const pp = params.get('pp');
-    if (pp) {
-      const r = form.querySelector(`input[name="pages_pro"][value="${pp}"]`);
+    const pc = params.get('pc');
+    if (pc) {
+      const r = form.querySelector(`input[name="pages_croissance"][value="${pc}"]`);
       if (r) r.checked = true;
     }
 
-    const member = params.get('member');
-    if (member && ['none', 'standard', 'roles', 'dossiers'].includes(member)) {
-      const r = form.querySelector(`input[name="member_level"][value="${member}"]`);
+    const suivi = params.get('suivi');
+    if (suivi && ['none', 'mensuel', 'trimestriel'].includes(suivi)) {
+      const r = form.querySelector(`input[name="suivi_plan"][value="${suivi}"]`);
       if (r) r.checked = true;
     }
 
@@ -81,12 +81,12 @@
     }
   }
 
-  function syncURL(site, pagesNum, member, seo, customItems) {
+  function syncURL(site, pagesNum, suivi, seo, customItems) {
     const params = new URLSearchParams();
     if (site) params.set('site', site);
     if (site === 'essentiel' && pagesNum && pagesNum !== '3') params.set('pe', pagesNum);
-    if (site === 'pro_admin' && pagesNum && pagesNum !== '5') params.set('pp', pagesNum);
-    if (member && member !== 'none') params.set('member', member);
+    if (site === 'croissance' && pagesNum && pagesNum !== '8') params.set('pc', pagesNum);
+    if (suivi && suivi !== 'none') params.set('suivi', suivi);
     if (seo && seo !== 'base') params.set('seo', seo);
     if (customItems.length > 0) params.set('custom', customItems.join(';'));
 
@@ -121,24 +121,18 @@
       }
       formulaTotal = baseFormulaCost + extraPagesCost;
     } else {
-      const ppInput = form.querySelector('input[name="pages_pro"]:checked');
-      pagesNum = ppInput ? ppInput.value : '5';
-      const p = parseInt(pagesNum, 10) || 5;
-      baseFormulaCost = 250000;
-      if (p > 5) {
-        extraPages = p - 5;
-        extraPagesCost = extraPages * 40000;
-      }
-      formulaTotal = baseFormulaCost + extraPagesCost;
+      const pcInput = form.querySelector('input[name="pages_croissance"]:checked');
+      pagesNum = pcInput ? pcInput.value : '8';
+      baseFormulaCost = 220000;
+      formulaTotal = 220000;
     }
 
-    // 3. Option Espace Membre & Authentification
-    const memberInput = form.querySelector('input[name="member_level"]:checked');
-    const member = memberInput ? memberInput.value : 'none';
-    let memberCost = 0;
-    if (member === 'standard') memberCost = 200000;
-    else if (member === 'roles') memberCost = 350000;
-    else if (member === 'dossiers') memberCost = 550000;
+    // 3. Suivi & Croissance
+    const suiviInput = form.querySelector('input[name="suivi_plan"]:checked');
+    const suivi = suiviInput ? suiviInput.value : 'none';
+    let suiviCost = 0;
+    if (suivi === 'mensuel') suiviCost = 20000;
+    else if (suivi === 'trimestriel') suiviCost = 50000;
 
     // 4. Référencement SEO
     const seoInput = form.querySelector('input[name="seo_level"]:checked');
@@ -158,10 +152,10 @@
       else box.classList.remove('selected');
     });
 
-    // Basculement entre sélecteur Essentiel et sélecteur Pro + Admin
+    // Basculement entre sélecteur Essentiel et sélecteur Croissance PME
     if (site === 'essentiel') {
       if (pagesEssentielSubstep) pagesEssentielSubstep.style.display = 'block';
-      if (pagesProSubstep) pagesProSubstep.style.display = 'none';
+      if (pagesCroissanceSubstep) pagesCroissanceSubstep.style.display = 'none';
 
       const p = parseInt(pagesNum, 10) || 3;
       if (badgePagesEssentiel) {
@@ -178,20 +172,20 @@
       });
     } else {
       if (pagesEssentielSubstep) pagesEssentielSubstep.style.display = 'none';
-      if (pagesProSubstep) pagesProSubstep.style.display = 'block';
+      if (pagesCroissanceSubstep) pagesCroissanceSubstep.style.display = 'block';
 
-      const p = parseInt(pagesNum, 10) || 5;
-      if (badgePagesPro) {
-        badgePagesPro.textContent = `${p} pages administrables (${formatFCFA(formulaTotal)})`;
+      const p = parseInt(pagesNum, 10) || 8;
+      if (badgePagesCroissance) {
+        badgePagesCroissance.textContent = `${p} pages incluses (220 000 FCFA)`;
       }
-      document.querySelectorAll('#pages-pro-substep .page-btn-item').forEach(item => {
-        const r = item.querySelector('input[name="pages_pro"]');
+      document.querySelectorAll('#pages-croissance-substep .page-btn-item').forEach(item => {
+        const r = item.querySelector('input[name="pages_croissance"]');
         if (r && r.checked) item.classList.add('selected');
         else item.classList.remove('selected');
       });
     }
 
-    // Mise à jour visuelle des lignes d'options (Espace Membre, SEO)
+    // Mise à jour visuelle des lignes d'options
     document.querySelectorAll('.option-row').forEach(row => {
       const r = row.querySelector('input[type="radio"]');
       if (r && r.checked) row.classList.add('selected');
@@ -199,25 +193,23 @@
     });
 
     // Total net
-    const total = formulaTotal + memberCost + seoCost;
+    const total = formulaTotal + suiviCost + seoCost;
 
-    // Rendu du récapitulatif proforma
     renderProforma({
       site,
       pagesNum,
       extraPages,
       extraPagesCost,
       formulaTotal,
-      member,
-      memberCost,
+      suivi,
+      suiviCost,
       seo,
       seoCost,
       total,
       customItems
     });
 
-    // Synchronisation URL
-    syncURL(site, pagesNum, member, seo, customItems);
+    syncURL(site, pagesNum, suivi, seo, customItems);
   }
 
   function renderProforma(state) {
@@ -228,73 +220,59 @@
     // Ligne 1 : Formule de site
     if (state.site === 'essentiel') {
       const p = parseInt(state.pagesNum, 10) || 3;
-      const extraText = p > 5 
+      const extraText = p > 5
         ? ` (${state.extraPages} page${state.extraPages > 1 ? 's' : ''} suppl. à +20 000 F/page)`
         : ' (3 à 5 pages incluses)';
       linesHtml += `
         <div class="summary-row">
           <div class="summary-row-left">
             <strong>Pack Vitrine Essentiel (${state.pagesNum} pages)</strong>
-            <p>Site statique ultra-rapide${extraText} · Nom de domaine .com standard et hébergement 1 an offerts*</p>
+            <p>Domaine .com + hébergement inclus la 1ʳᵉ année${extraText} · WhatsApp 1-clic · Livraison 3 à 7 jours</p>
           </div>
           <div class="summary-row-right">${formatFCFA(state.formulaTotal)}</div>
         </div>
       `;
     } else {
-      const p = parseInt(state.pagesNum, 10) || 5;
-      const extraText = p > 5
-        ? ` (Base 5 pages à 250k + ${state.extraPages} page${state.extraPages > 1 ? 's' : ''} suppl. à +40 000 F/page)`
-        : ' (5 pages avec espace administration sécurisé inclus)';
       linesHtml += `
         <div class="summary-row">
           <div class="summary-row-left">
-            <strong>Pack Vitrine Pro + Admin (${state.pagesNum} pages)</strong>
-            <p>Tableau de bord sécurisé inclus${extraText} · Nom de domaine .com standard et hébergement 1 an offerts*</p>
+            <strong>Pack Croissance PME (${state.pagesNum} pages)</strong>
+            <p>3 à 5 emails pro · Fiche Google Maps · 1 vidéo pub IA · 1 mois de suivi offert · Domaine &amp; hébergement inclus la 1ʳᵉ année</p>
           </div>
           <div class="summary-row-right">${formatFCFA(state.formulaTotal)}</div>
         </div>
       `;
     }
 
-    // Ligne 2 : Option Espace Membre & Authentification
-    if (state.member === 'standard') {
+    // Ligne 2 : Suivi & Croissance
+    if (state.suivi === 'mensuel') {
       linesHtml += `
         <div class="summary-row">
           <div class="summary-row-left">
-            <strong>Option Espace Membre Standard</strong>
-            <p>Authentification sécurisée (Email/Google), base de données cloud (Firebase) et profils membres privés</p>
+            <strong>Suivi &amp; Croissance Mensuel</strong>
+            <p>2 mises à jour/mois, sauvegardes/sécurité, optimisation continue Google Maps, support prioritaire WhatsApp</p>
           </div>
-          <div class="summary-row-right">+200 000 FCFA</div>
+          <div class="summary-row-right">+20 000 FCFA / mois</div>
         </div>
       `;
-    } else if (state.member === 'roles') {
+    } else if (state.suivi === 'trimestriel') {
       linesHtml += `
         <div class="summary-row">
           <div class="summary-row-left">
-            <strong>Option Espace Membre + Définition des Rôles</strong>
-            <p>Authentification + base de données Firebase + attribution des permissions et rôles utilisateurs</p>
+            <strong>Suivi &amp; Croissance Trimestriel</strong>
+            <p>2 mises à jour/mois, sauvegardes/sécurité, optimisation continue Google Maps, support prioritaire WhatsApp (forfait 3 mois)</p>
           </div>
-          <div class="summary-row-right">+350 000 FCFA</div>
-        </div>
-      `;
-    } else if (state.member === 'dossiers') {
-      linesHtml += `
-        <div class="summary-row">
-          <div class="summary-row-left">
-            <strong>Option Espace Membre Complet + Dépôt de Dossiers</strong>
-            <p>Authentification + gestion des rôles + espace sécurisé de téléversement et traitement de dossiers/fichiers</p>
-          </div>
-          <div class="summary-row-right">+550 000 FCFA</div>
+          <div class="summary-row-right">+50 000 FCFA / trimestre</div>
         </div>
       `;
     } else {
       linesHtml += `
         <div class="summary-row">
           <div class="summary-row-left">
-            <strong>Option Espace Membre</strong>
-            <p>Aucun espace membre (Site web public accessible directement à tous)</p>
+            <strong>Suivi &amp; Croissance</strong>
+            <p>${state.site === 'croissance' ? '1 mois de suivi initial offert avec le Pack Croissance PME (sans engagement ensuite)' : 'Sans suivi mensuel inclus'}</p>
           </div>
-          <div class="summary-row-right free">Inclus (0 FCFA)</div>
+          <div class="summary-row-right free">0 FCFA</div>
         </div>
       `;
     }
@@ -314,8 +292,8 @@
       linesHtml += `
         <div class="summary-row">
           <div class="summary-row-left">
-            <strong>Référencement naturel de base</strong>
-            <p>Titres, balises métadonnées et structure sémantique inclus dans votre forfait</p>
+            <strong>Référencement local de base</strong>
+            <p>Titres, balises métadonnées et structure sémantique inclus dans votre pack</p>
           </div>
           <div class="summary-row-right free">Inclus (0 FCFA)</div>
         </div>
@@ -324,7 +302,6 @@
 
     proformaLines.innerHTML = linesHtml;
 
-    // Affichage des besoins spécifiques sur devis
     if (state.customItems.length > 0) {
       proformaCustomNotes.style.display = 'block';
       proformaCustomList.innerHTML = state.customItems
@@ -340,38 +317,36 @@
     if (proformaTotalPrice) {
       proformaTotalPrice.innerHTML = `${formattedTotal} <small>FCFA</small>`;
       proformaTotalPrice.classList.remove('price-pulse');
-      void proformaTotalPrice.offsetWidth; // Force reflow
+      void proformaTotalPrice.offsetWidth;
       proformaTotalPrice.classList.add('price-pulse');
     }
 
-    // Génération du message WhatsApp complet et soigné
-    const siteLabel = state.site === 'essentiel' 
-      ? `Pack Vitrine Essentiel (${state.pagesNum} pages, statique ultra-rapide)`
-      : `Pack Vitrine Pro + Admin (${state.pagesNum} pages avec tableau de bord sécurisé)`;
+    const siteLabel = state.site === 'essentiel'
+      ? `Pack Vitrine Essentiel (${state.pagesNum} pages)`
+      : `Pack Croissance PME (${state.pagesNum} pages, emails pro, Google Maps, 1 vidéo pub IA, 1 mois suivi offert)`;
 
-    let memberLabel = 'Aucun (Site public standard)';
-    if (state.member === 'standard') memberLabel = 'Espace Membre Standard (+200 000 FCFA)';
-    else if (state.member === 'roles') memberLabel = 'Espace Membre + Rôles (+350 000 FCFA)';
-    else if (state.member === 'dossiers') memberLabel = 'Espace Membre Complet + Dépôt de dossiers (+550 000 FCFA)';
+    let suiviLabel = state.site === 'croissance' ? '1 mois offert inclus (sans abonnement)' : 'Sans suivi mensuel';
+    if (state.suivi === 'mensuel') suiviLabel = 'Suivi & Croissance Mensuel (+20 000 FCFA/mois)';
+    else if (state.suivi === 'trimestriel') suiviLabel = 'Suivi & Croissance Trimestriel (+50 000 FCFA/trimestre)';
 
-    const seoLabel = state.seo === 'cible' 
-      ? 'SEO spécifique par cible (+15 000 FCFA)' 
-      : 'SEO de base local (Inclus 0 FCFA)';
+    const seoLabel = state.seo === 'cible'
+      ? 'SEO spécifique par cible (+15 000 FCFA)'
+      : 'SEO local de base (Inclus 0 FCFA)';
 
     const customText = state.customItems.length > 0
-      ? `\n- Besoins spécifiques complémentaires (Sur devis) : ${state.customItems.join(', ')}`
+      ? `\n- Options complémentaires (Sur devis) : ${state.customItems.join(', ')}`
       : '';
 
     const waText = `Bonjour WEB AFRICA,
 
-Je viens d'estimer mon devis sur votre estimateur en direct. Voici le récapitulatif de ma configuration :
+Je viens d'estimer mon devis sur votre configurateur en direct :
 
 - Formule choisie : ${siteLabel} [${formatFCFA(state.formulaTotal)}]
-- Option Espace Membre : ${memberLabel}
+- Suivi & Croissance : ${suiviLabel}
 - Référencement Google : ${seoLabel}${customText}
 
-👉 Montant Total Estimé : ${formatFCFA(state.total)}
-(Modalités : 50% à la commande · 50% à la livraison après validation)
+Montant Total Estimé : ${formatFCFA(state.total)}
+(Modalités : 50% à la commande · 50% à la livraison · Domaine .com et hébergement inclus la 1ʳᵉ année)
 
 Je souhaite échanger avec vous pour concrétiser ce projet.`;
 
@@ -384,7 +359,7 @@ Je souhaite échanger avec vous pour concrétiser ce projet.`;
         try {
           await navigator.clipboard.writeText(waText);
           if (copyStatus) {
-            copyStatus.textContent = '✓ Détails du devis copiés dans le presse-papier !';
+            copyStatus.textContent = 'Détails du devis copiés dans le presse-papier.';
             setTimeout(() => { copyStatus.textContent = ''; }, 3500);
           }
         } catch (e) {
@@ -396,14 +371,12 @@ Je souhaite échanger avec vous pour concrétiser ce projet.`;
     }
   }
 
-  // Écouteurs d'événements exhaustifs (change + input + click direct pour mobile/touch)
   form.addEventListener('change', recalculate);
   form.addEventListener('input', recalculate);
 
-  // Clic tactile / souris direct sur les cartes et options
   document.querySelectorAll('.formula-box').forEach(box => {
     box.style.cursor = 'pointer';
-    box.addEventListener('click', (e) => {
+    box.addEventListener('click', () => {
       const radio = box.querySelector('input[name="site_type"]');
       if (radio && !radio.checked) {
         radio.checked = true;
@@ -414,7 +387,7 @@ Je souhaite échanger avec vous pour concrétiser ce projet.`;
 
   document.querySelectorAll('.page-btn-item').forEach(item => {
     item.style.cursor = 'pointer';
-    item.addEventListener('click', (e) => {
+    item.addEventListener('click', () => {
       const radio = item.querySelector('input[type="radio"]');
       if (radio && !radio.checked) {
         radio.checked = true;
@@ -425,7 +398,7 @@ Je souhaite échanger avec vous pour concrétiser ce projet.`;
 
   document.querySelectorAll('.option-row').forEach(row => {
     row.style.cursor = 'pointer';
-    row.addEventListener('click', (e) => {
+    row.addEventListener('click', () => {
       const radio = row.querySelector('input[type="radio"]');
       if (radio && !radio.checked) {
         radio.checked = true;
@@ -434,8 +407,6 @@ Je souhaite échanger avec vous pour concrétiser ce projet.`;
     });
   });
 
-  // Initialisation au chargement
   initFromURL();
   recalculate();
-
 })();

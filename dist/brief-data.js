@@ -18,10 +18,10 @@ export const finalFields=[
 {id:'precisions',label:'Autres précisions, contraintes ou choses à éviter',type:'textarea'}
 ];
 export const briefs={
-site:{name:'Site web',short:'Un site vitrine ou e-commerce adapté à votre activité.',time:'8 à 12 minutes',intro:'Pages, fonctionnalités, contenus, domaine et objectifs : précisez l’essentiel pour préparer un devis utile.',fields:[
-{id:'objectif',label:'Quel est l’objectif principal du site ?',type:'select',required:true,options:['Recevoir des demandes de devis','Présenter l’entreprise et rassurer','Vendre des produits','Recevoir des inscriptions','Présenter un catalogue','Autre — à préciser dans les détails']},
-{id:'type',label:'Quel type de site souhaitez-vous ?',type:'select',required:true,options:['Une page de présentation','Site vitrine de plusieurs pages','Catalogue sans paiement en ligne','Boutique avec panier','Refonte d’un site existant','Je souhaite être conseillé']},
-{id:'formule',label:'Une formule vous intéresse-t-elle ?',type:'select',options:['À définir ensemble','Pack Vitrine Essentiel — 119 000 FCFA','Pack Vitrine Pro + Admin — 250 000 à 450 000 FCFA','Option Espace Membre — dès +200 000 FCFA','Boutique ou sur mesure — sur devis']},
+site:{name:'Site web',short:'Un site vitrine professionnel adapté à votre activité.',time:'8 à 12 minutes',intro:'Pages, fonctionnalités, contenus, domaine et objectifs : précisez l’essentiel pour préparer un devis utile.',fields:[
+{id:'objectif',label:'Quel est l’objectif principal du site ?',type:'select',required:true,options:['Recevoir des demandes de devis','Présenter l’entreprise et rassurer','Présenter un catalogue de services','Autre : à préciser dans les détails']},
+{id:'type',label:'Quel type de site souhaitez-vous ?',type:'select',required:true,options:['Site vitrine de 3 à 5 pages','Site complet jusqu’à 8 pages','Refonte d’un site existant','Je souhaite être conseillé']},
+{id:'formule',label:'Une formule vous intéresse-t-elle ?',type:'select',options:['À définir ensemble','Pack Vitrine Essentiel : 119 000 FCFA','Pack Croissance PME : 220 000 FCFA','Suivi & Croissance : 20 000 FCFA/mois (ou 50 000 FCFA/trimestre)','Refonte ou sur mesure : sur devis']},
 {id:'pages',label:'Quelles pages souhaitez-vous ?',type:'checks',options:['Accueil','À propos','Services','Réalisations','Tarifs','Catalogue / boutique','Formations','Blog / conseils','FAQ','Contact']},
 {id:'details',label:'Décrivez les services ou produits à présenter',required:true,type:'textarea',placeholder:'Liste des prestations, catégories et informations importantes.'},
 {id:'fonctions',label:'Quelles fonctionnalités vous seraient utiles ?',type:'checks',options:['WhatsApp','Formulaire de devis','Carte / itinéraire','Galerie photos','Téléchargement de documents','Prise de rendez-vous','Inscription','Paiement en ligne','Newsletter','Espace privé','Gestion autonome des contenus']},
@@ -30,7 +30,7 @@ site:{name:'Site web',short:'Un site vitrine ou e-commerce adapté à votre acti
 {id:'contenus',label:'Vos textes et photos sont-ils prêts ?',type:'select',options:['Oui, tout est prêt','Une partie seulement','Non, j’ai besoin de rédaction / visuels','À vérifier']},
 {id:'domaine',label:'Avez-vous déjà un nom de domaine ?',placeholder:'Indiquez le domaine ou vos idées de nom. Ne transmettez aucun mot de passe.'},
 {id:'hebergement',label:'Avez-vous un hébergement ou une plateforme actuelle ?',placeholder:'Nom du fournisseur, si connu. Aucun accès confidentiel.'},
-{id:'emails',label:'Souhaitez-vous des adresses e-mail professionnelles ?',placeholder:'Ex. : contact@votredomaine — 2 boîtes'},
+{id:'emails',label:'Souhaitez-vous des adresses e-mail professionnelles ?',placeholder:'Ex. : contact@votredomaine (3 à 5 boîtes)'},
 {id:'coordonnees',label:'Coordonnées à afficher publiquement',type:'textarea',placeholder:'Téléphone, e-mail, adresse professionnelle, horaires. Uniquement les informations à publier.'},
 {id:'design',label:'Couleurs, style et sites dont vous aimez l’approche',type:'textarea',placeholder:'Collez 1 à 3 liens et expliquez ce qui vous plaît, sans demander une copie.'},
 {id:'suivi',label:'Qui mettra les contenus à jour ?',type:'select',options:['Moi / mon équipe','WEB AFRICA, avec une offre de suivi','À définir ensemble']}

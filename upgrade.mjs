@@ -25,22 +25,22 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
         <span class="eyebrow-cyan">TARIFS CLAIRS &amp; TRANSPARENTS</span>
         <h2>Le bon site web, au juste prix en FCFA.</h2>
       </div>
-      <p>Des formules tout compris sans frais cachés. Nom de domaine .com standard et hébergement 1 an offerts*.</p>
+      <p>3 formules tout compris sans frais cachés. Nom de domaine .com standard et hébergement inclus la 1ʳᵉ année.</p>
     </div>
 
     <div class="pricing-overview-grid">
       <article class="pricecard">
-        <span class="ribbon">Formule Populaire</span>
+        <span class="ribbon">Prix d’entrée</span>
         <h3>Pack Vitrine Essentiel</h3>
         <p>Idéal pour PME, artisans, cabinets et commerces voulant une présence claire et rapide.</p>
         <div class="price">119 000 <small>FCFA</small></div>
         <p class="price-sub">Création complète · 50% commande / 50% livraison</p>
         <ul>
-          <li>Site statique rapide de 3 à 5 pages</li>
-          <li>Nom de domaine .com + hébergement 1 an offerts*</li>
-          <li>Design moderne 100% adapté aux smartphones</li>
+          <li>3 à 5 pages rapides et adaptées au mobile</li>
+          <li>Domaine .com + hébergement inclus la 1ʳᵉ année</li>
           <li>Bouton WhatsApp 1-clic et formulaire de contact</li>
           <li>SEO local de base inclus</li>
+          <li>Sans suivi mensuel inclus</li>
         </ul>
         <div class="pricecard-actions">
           <a class="btn-popy-glass" href="/tarifs/#estimateur">Configurer cette formule ↗</a>
@@ -50,41 +50,42 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
 
       <article class="pricecard featured">
         <span class="ribbon">Recommandé Entreprises</span>
-        <h3>Pack Vitrine Pro + Admin</h3>
-        <p>Pour modifier vous-même certains textes et photos en toute autonomie.</p>
-        <div class="price">250 000 à 450 000 <small>FCFA</small></div>
-        <p class="price-sub">Selon volume de pages (5 à 10 pages) · Espace Admin inclus</p>
+        <h3>Pack Croissance PME</h3>
+        <p>Pour les entreprises qui veulent convertir sur Google Maps, e-mails pro et vidéo de lancement.</p>
+        <div class="price">220 000 <small>FCFA</small></div>
+        <p class="price-sub">Création complète + lancement · 50% commande / 50% livraison</p>
         <ul>
-          <li>Tout ce qui est inclus dans le Pack Essentiel</li>
-          <li>Tableau de bord administrateur simple et sécurisé</li>
-          <li>Modification autonome de certains textes et photos</li>
-          <li>Nombre de pages évolutif jusqu'à 10 pages</li>
-          <li>Formation de 30 minutes offerte</li>
+          <li>Jusqu’à 8 pages sur mesure</li>
+          <li>3 à 5 e-mails pro (contact@entreprise.com)</li>
+          <li>Création / optimisation fiche Google Maps</li>
+          <li>1 vidéo publicitaire IA de lancement</li>
+          <li>1 mois de suivi &amp; maintenance offert</li>
         </ul>
         <div class="pricecard-actions">
-          <a class="btn-popy-primary" href="/tarifs/#estimateur"><span>Configurer avec Espace Admin</span> <span class="btn-arrow">↗</span></a>
+          <a class="btn-popy-primary" href="/tarifs/#estimateur"><span>Choisir Croissance PME</span> <span class="btn-arrow">↗</span></a>
         </div>
-        <p class="note"><strong>Délai :</strong> 7 à 14 jours ouvrés</p>
+        <p class="note"><strong>Délai :</strong> 5 à 10 jours ouvrés</p>
       </article>
 
       <article class="pricecard">
-        <span class="ribbon">Option Métier</span>
-        <h3>Option Espace Membre</h3>
-        <p>Pour les plateformes avec comptes membres privés, rôles et dépôt de dossiers.</p>
-        <div class="price">+200 000 à +550 000 <small>FCFA</small></div>
-        <p class="price-sub">Supplément cumulable sur Pack Essentiel ou Pro</p>
+        <span class="ribbon">Tranquillité</span>
+        <h3>Suivi &amp; Croissance</h3>
+        <p>Gardez votre site à jour, sécurisé et visible en continu sur Google Maps.</p>
+        <div class="price">20 000 <small>FCFA / mois</small></div>
+        <p class="price-sub">Ou 50 000 FCFA / trimestre · Sans engagement</p>
         <ul>
-          <li>Authentification sécurisée (Firebase / Cloud)</li>
-          <li>Définition et gestion des rôles (Admin, Membres...)</li>
-          <li>Espace privé pour dépôt et suivi de dossiers</li>
-          <li>Protection et chiffrement des données sensibles</li>
+          <li>2 mises à jour de contenus par mois</li>
+          <li>Sauvegardes régulières &amp; surveillance sécurité</li>
+          <li>Optimisation continue fiche Google Maps</li>
+          <li>Support prioritaire direct sur WhatsApp</li>
         </ul>
         <div class="pricecard-actions">
-          <a class="btn-popy-glass" href="/tarifs/#estimateur">Ajouter cette option ↗</a>
+          <a class="btn-popy-glass" href="/tarifs/#estimateur">Ajouter le suivi ↗</a>
         </div>
-        <p class="note"><strong>Délai :</strong> +5 à 10 jours ouvrés</p>
+        <p class="note"><strong>Activation :</strong> Immédiate dès la mise en ligne</p>
       </article>
     </div>
+    <p class="pricing-renewal-note">Nom de domaine (.com standard) et hébergement inclus la 1ʳᵉ année ; renouvellement à partir de l’année 2 à la charge du client.</p>
 
     <div class="pricing-cta-center">
       <a href="/tarifs/#estimateur" class="btn-popy-primary">
@@ -119,7 +120,7 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
             </div>
             <div class="hero-points">
               <span class="tech-chip"><svg class="tech-chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> Pack Vitrine dès 119 000 FCFA</span>
-              <span class="tech-chip"><svg class="tech-chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Domaine .com + hébergement 1 an offerts*</span>
+              <span class="tech-chip"><svg class="tech-chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> Domaine .com + hébergement inclus la 1ʳᵉ année</span>
               <span class="tech-chip"><svg class="tech-chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><line x1="12" x2="12.01" y1="18" y2="18"/></svg> 100% Fluide sur smartphone</span>
             </div>
           </div>
@@ -192,10 +193,10 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
             <div class="calc-spotlight-left">
               <span class="eyebrow-cyan">ESTIMATEUR EN DIRECT</span>
               <h2>Estimez votre projet en 30 secondes chrono.</h2>
-              <p>Fini les devis opaques et les attentes interminables. Choisissez votre formule (Vitrine Essentiel, Vitrine Pro + Admin, Espace Membre, SEO) : votre tarif exact en FCFA se calcule en temps réel avec synthèse complète pour WhatsApp.</p>
+              <p>Fini les devis opaques et les attentes interminables. Choisissez votre formule (Pack Vitrine Essentiel, Pack Croissance PME, Suivi &amp; Croissance, SEO) : votre tarif exact en FCFA se calcule en temps réel avec synthèse complète pour WhatsApp.</p>
               <div class="calc-features-list">
                 <span><svg class="check-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polyline points="20 6 9 17 4 12"/></svg> 100% transparent &amp; sans engagement</span>
-                <span><svg class="check-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polyline points="20 6 9 17 4 12"/></svg> Calcul dynamique selon vos options (Vitrine, Admin, Espace Membre)</span>
+                <span><svg class="check-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polyline points="20 6 9 17 4 12"/></svg> Calcul dynamique selon vos options (Essentiel, Croissance PME, Suivi)</span>
                 <span><svg class="check-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><polyline points="20 6 9 17 4 12"/></svg> Synthèse complète prête à envoyer sur WhatsApp</span>
               </div>
               <div class="calc-cta-group">
@@ -214,23 +215,23 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
                 </div>
                 <div class="preview-content">
                   <div class="preview-row">
-                    <span>Formule choisie</span>
-                    <strong>Pack Vitrine Essentiel</strong>
+                    <span>Pack Vitrine Essentiel</span>
+                    <strong>119 000 FCFA</strong>
                   </div>
                   <div class="preview-row">
-                    <span>Volume de pages</span>
-                    <strong>3 à 5 pages incluses</strong>
+                    <span>Pack Croissance PME</span>
+                    <strong>220 000 FCFA</strong>
                   </div>
                   <div class="preview-row">
-                    <span>Espace Admin</span>
-                    <strong>Optionnel (Pro dès 250k)</strong>
+                    <span>Suivi &amp; Croissance</span>
+                    <strong>20 000 FCFA/mois</strong>
                   </div>
                   <div class="preview-row">
                     <span>Domaine + Hébergement</span>
-                    <strong>Offerts la 1ʳᵉ année*</strong>
+                    <strong>Inclus la 1ʳᵉ année</strong>
                   </div>
                   <div class="preview-total-box">
-                    <span>MONTANT TOTAL ESTIMÉ</span>
+                    <span>DÉMARRAGE CLÉ EN MAIN</span>
                     <strong>119 000 <small>FCFA</small></strong>
                     <small class="preview-terms">50% commande · 50% livraison</small>
                   </div>
@@ -270,21 +271,21 @@ export function upgrade(pages, { add, head, section, cta, prices, faq, steps, li
           <div class="expertise-bento-grid">
             ${[
               ['01', 'Sites vitrines professionnels', 'Clairs, ultra-rapides sur smartphone et connectés directement à votre WhatsApp.', 'site-vitrine', 'site', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>`, 'Dès 119 000 FCFA'],
-              ['02', 'Solutions Digitales sur mesure', 'Outils internes, calculateurs de devis, automatisations et capture de prospects.', 'solutions-digitales', 'solutions', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`, 'Sur devis'],
-              ['03', 'Référencement local Google', 'Des pages optimisées pour être trouvé facilement à Ouagadougou et au Burkina.', 'seo-local', 'seo', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`, 'Audit dès 50 000 FCFA'],
-              ['04', 'Boutiques & e-commerce', 'Catalogues interactifs, paniers d’achat et commandes directes reliées à WhatsApp.', 'site-e-commerce', 'ecommerce', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>`, 'Sur devis']
+              ['02', 'Suivi &amp; Maintenance mensuelle', 'Mises à jour régulières, sauvegardes sécurité, Google Maps et support prioritaire WhatsApp.', 'maintenance', 'maintenance', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>`, 'Dès 20 000 FCFA/mois'],
+              ['03', 'Référencement local Google', 'Des pages optimisées et une fiche Google Maps soignée pour être trouvé à Ouagadougou.', 'seo-local', 'seo', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`, 'Inclus ou dès 50 000 F'],
+              ['04', 'Vidéos publicitaires IA', 'Des vidéos courtes percutantes pour présenter votre activité sur les réseaux et WhatsApp.', 'videos-pub-ia', 'video', `<svg class="bento-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polygon points="23 7 16 12 23 17 23 7"/><rect width="15" height="14" x="1" y="5" rx="2" ry="2"/></svg>`, 'Pack Croissance / devis']
             ].map(([n, t, d, s, b, icon, price]) => `
               <article class="bento-card">
                 <div class="bento-top">
                   <span class="bento-num">${n} / EXPERTISE</span>
-                  <span class="bento-arrow">↗</span>
+                  <span class="bento-arrow" aria-hidden="true">↗</span>
                 </div>
                 <div class="bento-icon-popy" aria-hidden="true">${icon}</div>
                 <h3>${t}</h3>
                 <p>${d}</p>
                 <div class="bento-footer">
                   <span class="bento-price-tag">${price}</span>
-                  ${link('services/' + s, 'Découvrir le service ↗', 'textlink')}
+                  ${link('services/' + s, 'Découvrir le service', 'textlink')}
                 </div>
               </article>
             `).join('')}
